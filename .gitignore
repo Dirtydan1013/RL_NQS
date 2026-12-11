@@ -1,0 +1,11 @@
+# 虛擬環境，可由 uv.lock 重建
+.venv/
+
+# Python 快取
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 原始結果檔與模型參數（約 300 MB），另外備份，不進版本控制
+results/
+results_backup.tar.gz
