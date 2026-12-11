@@ -1,0 +1,115 @@
+### from scratch, no projection, d32L4
+levels E - E0: 0.0000 0.1480 2.1617 2.1706 2.1706 2.3734
+<T> of levels: -1.00 +1.00 -1.00 +0.38 +0.38 +1.00
+(E - E0) / |E0|: 0.00e+00 5.81e-03 8.48e-02 8.51e-02 8.51e-02 9.31e-02
+J_N16_j0.7_r1_s0: rel_err 4.14e-01 weights 0.000 0.000 0.002 0.000 0.002 0.000 rest 0.996 <T> -0.000 dimer +0.092 bond mean -0.202
+J_N16_j0.7_r1_s1: rel_err 6.26e-01 weights 0.000 0.000 0.001 0.000 0.000 0.000 rest 0.998 <T> -0.000 dimer -0.153 bond mean -0.020
+J_N16_j0.7_r1_s2: rel_err 8.37e-02 weights 0.239 0.276 0.000 0.014 0.005 0.000 rest 0.466 <T> -0.002 dimer -0.371 bond mean -0.303
+J_N16_j0.7_r1_s3: rel_err 1.38e-01 weights 0.000 0.002 0.011 0.007 0.013 0.044 rest 0.924 <T> -0.006 dimer +0.085 bond mean -0.299
+J_N16_j0.7_r0.1a100_s0: rel_err 1.18e-02 weights 0.467 0.482 0.000 0.000 0.000 0.001 rest 0.050 <T> +0.001 dimer -0.387 bond mean -0.266
+J_N16_j0.7_r0.1a100_s1: rel_err 9.87e-03 weights 0.474 0.484 0.000 0.000 0.000 0.001 rest 0.040 <T> -0.001 dimer +0.384 bond mean -0.264
+J_N16_j0.7_r0.1a100_s2: rel_err 1.22e-02 weights 0.464 0.480 0.000 0.000 0.000 0.000 rest 0.056 <T> +0.003 dimer -0.387 bond mean -0.268
+J_N16_j0.7_r0.1a100_s3: rel_err 1.28e-02 weights 0.458 0.477 0.000 0.000 0.000 0.000 rest 0.065 <T> +0.006 dimer +0.384 bond mean -0.270
+J_N16_j0.7_budget_s0: rel_err 1.23e-02 weights 0.468 0.479 0.000 0.000 0.000 0.001 rest 0.051 <T> -0.003 dimer +0.391 bond mean -0.267
+J_N16_j0.7_budget_s1: rel_err 1.35e-02 weights 0.468 0.475 0.000 0.000 0.000 0.000 rest 0.057 <T> -0.004 dimer -0.382 bond mean -0.264
+J_N16_j0.7_budget_s2: rel_err 8.17e-03 weights 0.500 0.478 0.003 0.000 0.000 0.000 rest 0.018 <T> -0.029 dimer +0.383 bond mean -0.257
+J_N16_j0.7_budget_s3: rel_err 1.81e-02 weights 0.440 0.460 0.001 0.002 0.002 0.001 rest 0.094 <T> -0.001 dimer +0.389 bond mean -0.278
+D_N16_j0.7_d32L4_lrdecay_ns8192_s0: rel_err 8.20e-03 weights 0.478 0.487 0.000 0.000 0.000 0.001 rest 0.034 <T> +0.001 dimer -0.380 bond mean -0.262
+D_N16_j0.7_d32L4_lrdecay_ns8192_s1: rel_err 8.07e-03 weights 0.483 0.483 0.000 0.001 0.000 0.001 rest 0.032 <T> -0.005 dimer +0.378 bond mean -0.262
+
+### from scratch, no projection, d64L6
+levels E - E0: 0.0000 0.1480 2.1617 2.1706 2.1706 2.3734
+<T> of levels: -1.00 +1.00 -1.00 +0.38 +0.38 +1.00
+(E - E0) / |E0|: 0.00e+00 5.81e-03 8.48e-02 8.51e-02 8.51e-02 9.31e-02
+W_N16_j0.7_scratch_d64L6_r0.1a100_s0: rel_err 6.35e-03 weights 0.500 0.486 0.002 0.000 0.000 0.000 rest 0.012 <T> -0.020 dimer +0.379 bond mean -0.256
+W_N16_j0.7_scratch_d64L6_r0.1a100_s1: rel_err 7.83e-03 weights 0.489 0.490 0.000 0.000 0.000 0.000 rest 0.021 <T> -0.006 dimer +0.384 bond mean -0.256
+D_N16_j0.7_d64L6_const_s0: rel_err 6.27e-03 weights 0.500 0.487 0.002 0.000 0.000 0.000 rest 0.012 <T> -0.019 dimer +0.380 bond mean -0.257
+D_N16_j0.7_d64L6_const_s1: rel_err 9.94e-03 weights 0.474 0.483 0.000 0.000 0.000 0.001 rest 0.042 <T> -0.003 dimer +0.387 bond mean -0.263
+D_N16_j0.7_d64L6_const_s2: rel_err 1.05e-02 weights 0.495 0.480 0.002 0.000 0.000 0.000 rest 0.023 <T> -0.019 dimer -0.375 bond mean -0.254
+D_N16_j0.7_d64L6_lrdecay_ns8192_s0: rel_err 3.56e-03 weights 0.517 0.480 0.000 0.000 0.000 0.000 rest 0.002 <T> -0.037 dimer +0.372 bond mean -0.253
+D_N16_j0.7_d64L6_lrdecay_ns8192_s1: rel_err 4.26e-03 weights 0.503 0.491 0.000 0.000 0.000 0.000 rest 0.006 <T> -0.014 dimer +0.377 bond mean -0.254
+D_N16_j0.7_d64L6_lrdecay_ns8192_s2: rel_err 3.64e-03 weights 0.508 0.488 0.000 0.000 0.000 0.000 rest 0.003 <T> -0.021 dimer -0.373 bond mean -0.254
+D_N16_j0.7_d64L6_lrdecay_s0: rel_err 4.86e-03 weights 0.504 0.488 0.001 0.000 0.000 0.000 rest 0.007 <T> -0.020 dimer +0.376 bond mean -0.255
+D_N16_j0.7_d64L6_lrdecay_s1: rel_err 5.94e-03 weights 0.493 0.493 0.000 0.000 0.000 0.000 rest 0.014 <T> -0.005 dimer +0.381 bond mean -0.257
+D_N16_j0.7_d64L6_lrdecay_s2: rel_err 8.85e-03 weights 0.477 0.486 0.000 0.000 0.000 0.001 rest 0.035 <T> -0.002 dimer -0.382 bond mean -0.264
+
+### supervised fits and warm starts, d32L4
+levels E - E0: 0.0000 0.1480 2.1617 2.1706 2.1706 2.3734
+<T> of levels: -1.00 +1.00 -1.00 +0.38 +0.38 +1.00
+(E - E0) / |E0|: 0.00e+00 5.81e-03 8.48e-02 8.51e-02 8.51e-02 9.31e-02
+results/sfit_F_N16_j0.7_d32L4_s0: rel_err 4.35e-03 weights 0.994 0.000 0.000 0.000 0.000 0.000 rest 0.006 <T> -0.996 dimer -0.001 bond mean -0.237
+results/sfit_F_N16_j0.7_d32L4_s1: rel_err 4.43e-03 weights 0.993 0.000 0.000 0.000 0.000 0.000 rest 0.007 <T> -0.995 dimer +0.000 bond mean -0.237
+W_N16_j0.7_warm_d32L4_s0: rel_err 1.00e-02 weights 0.972 0.003 0.000 0.000 0.000 0.000 rest 0.025 <T> -0.976 dimer -0.039 bond mean -0.247
+W_N16_j0.7_warm_d32L4_s1: rel_err 1.49e-02 weights 0.961 0.004 0.000 0.000 0.000 0.000 rest 0.035 <T> -0.958 dimer -0.001 bond mean -0.244
+
+### supervised fits and warm starts, d64L6
+levels E - E0: 0.0000 0.1480 2.1617 2.1706 2.1706 2.3734
+<T> of levels: -1.00 +1.00 -1.00 +0.38 +0.38 +1.00
+(E - E0) / |E0|: 0.00e+00 5.81e-03 8.48e-02 8.51e-02 8.51e-02 9.31e-02
+results/sfit_F_N16_j0.7_d64L6_s0: rel_err 5.35e-04 weights 0.999 0.000 0.000 0.000 0.000 0.000 rest 0.001 <T> -1.000 dimer +0.000 bond mean -0.237
+results/sfit_F_N16_j0.7_d64L6_s1: rel_err 6.16e-04 weights 0.999 0.000 0.000 0.000 0.000 0.000 rest 0.001 <T> -0.999 dimer +0.000 bond mean -0.237
+W_N16_j0.7_warm_d64L6_s0: rel_err 6.31e-03 weights 0.983 0.002 0.000 0.000 0.000 0.000 rest 0.015 <T> -0.982 dimer +0.013 bond mean -0.242
+W_N16_j0.7_warm_d64L6_s1: rel_err 6.26e-03 weights 0.979 0.001 0.005 0.000 0.000 0.000 rest 0.015 <T> -0.989 dimer -0.019 bond mean -0.246
+V_N16_j0.7_warm_d64L6_lr3e-5_s0: rel_err 8.16e-04 weights 0.999 0.000 0.000 0.000 0.000 0.000 rest 0.001 <T> -0.999 dimer +0.000 bond mean -0.238
+V_N16_j0.7_warm_d64L6_lr3e-5_s1: rel_err 8.55e-04 weights 0.998 0.000 0.000 0.000 0.000 0.000 rest 0.002 <T> -0.999 dimer +0.000 bond mean -0.239
+V_N16_j0.7_warm_d64L6_lrscale_s0: rel_err 1.91e-03 weights 0.996 0.000 0.000 0.000 0.000 0.000 rest 0.004 <T> -0.997 dimer +0.000 bond mean -0.239
+V_N16_j0.7_warm_d64L6_lrscale_s1: rel_err 2.30e-03 weights 0.995 0.000 0.000 0.000 0.000 0.000 rest 0.005 <T> -0.997 dimer -0.002 bond mean -0.240
+V_N16_j0.7_warm_d64L6_ns8192_lrscale_s0: rel_err 8.45e-04 weights 0.999 0.000 0.000 0.000 0.000 0.000 rest 0.001 <T> -0.999 dimer +0.000 bond mean -0.238
+V_N16_j0.7_warm_d64L6_ns8192_lrscale_s1: rel_err 6.89e-04 weights 0.999 0.000 0.000 0.000 0.000 0.000 rest 0.001 <T> -0.999 dimer +0.001 bond mean -0.238
+V_N16_j0.7_warm_d64L6_ns8192_s0: rel_err 1.31e-03 weights 0.997 0.001 0.000 0.000 0.000 0.000 rest 0.003 <T> -0.996 dimer +0.001 bond mean -0.239
+V_N16_j0.7_warm_d64L6_ns8192_s1: rel_err 1.12e-03 weights 0.997 0.000 0.001 0.000 0.000 0.000 rest 0.002 <T> -0.999 dimer -0.003 bond mean -0.239
+
+### translation projection chi=-1, 2 translations, d32L4
+levels E - E0: 0.0000 0.1480 2.1617 2.1706 2.1706 2.3734
+<T> of levels: -1.00 +1.00 -1.00 +0.38 +0.38 +1.00
+(E - E0) / |E0|: 0.00e+00 5.81e-03 8.48e-02 8.51e-02 8.51e-02 9.31e-02
+T_N16_j0.7_d32L4_tm_s0: rel_err 8.46e-03 weights 0.963 0.000 0.000 0.000 0.000 0.000 rest 0.037 <T> -0.992 dimer +0.000 bond mean -0.252
+T_N16_j0.7_d32L4_tm_s1: rel_err 9.84e-03 weights 0.951 0.000 0.001 0.000 0.000 0.000 rest 0.048 <T> -0.984 dimer +0.000 bond mean -0.251
+T_N16_j0.7_d32L4_tm_s2: rel_err 8.62e-03 weights 0.953 0.000 0.000 0.000 0.001 0.000 rest 0.046 <T> -0.986 dimer +0.000 bond mean -0.251
+T_N16_j0.7_d32L4_tm_s3: rel_err 7.39e-03 weights 0.970 0.000 0.000 0.000 0.000 0.000 rest 0.030 <T> -0.994 dimer -0.000 bond mean -0.250
+
+### translation projection chi=+1, 2 translations, d32L4
+levels E - E0: 0.0000 0.1480 2.1617 2.1706 2.1706 2.3734
+<T> of levels: -1.00 +1.00 -1.00 +0.38 +0.38 +1.00
+(E - E0) / |E0|: 0.00e+00 5.81e-03 8.48e-02 8.51e-02 8.51e-02 9.31e-02
+T_N16_j0.7_d32L4_tp_s0: rel_err 1.44e-02 weights 0.000 0.949 0.000 0.000 0.000 0.000 rest 0.051 <T> +0.979 dimer -0.000 bond mean -0.281
+T_N16_j0.7_d32L4_tp_s1: rel_err 9.36e-03 weights 0.000 0.988 0.000 0.000 0.000 0.000 rest 0.012 <T> +0.997 dimer +0.000 bond mean -0.274
+
+### translation projection chi=-1, 4 translations, d32L4
+levels E - E0: 0.0000 0.1480 2.1617 2.1706 2.1706 2.3734
+<T> of levels: -1.00 +1.00 -1.00 +0.38 +0.38 +1.00
+(E - E0) / |E0|: 0.00e+00 5.81e-03 8.48e-02 8.51e-02 8.51e-02 9.31e-02
+T_N16_j0.7_d32L4_tm4_s0: rel_err 3.02e-03 weights 0.990 0.000 0.000 0.000 0.000 0.000 rest 0.010 <T> -0.996 dimer -0.000 bond mean -0.242
+T_N16_j0.7_d32L4_tm4_s1: rel_err 2.62e-03 weights 0.991 0.000 0.001 0.000 0.000 0.000 rest 0.008 <T> -0.997 dimer +0.000 bond mean -0.242
+T_N16_j0.7_d32L4_tm4_s2: rel_err 2.83e-03 weights 0.989 0.000 0.000 0.000 0.000 0.000 rest 0.011 <T> -0.995 dimer -0.000 bond mean -0.241
+T_N16_j0.7_d32L4_tm4_s3: rel_err 3.05e-03 weights 0.989 0.000 0.000 0.000 0.000 0.000 rest 0.011 <T> -0.996 dimer -0.000 bond mean -0.242
+
+### translation projection chi=-1, 8 translations, d32L4
+levels E - E0: 0.0000 0.1480 2.1617 2.1706 2.1706 2.3734
+<T> of levels: -1.00 +1.00 -1.00 +0.38 +0.38 +1.00
+(E - E0) / |E0|: 0.00e+00 5.81e-03 8.48e-02 8.51e-02 8.51e-02 9.31e-02
+T_N16_j0.7_d32L4_tm8_s0: rel_err 1.17e-03 weights 0.997 0.000 0.000 0.000 0.000 0.000 rest 0.003 <T> -0.998 dimer +0.000 bond mean -0.239
+T_N16_j0.7_d32L4_tm8_s1: rel_err 8.94e-03 weights 0.974 0.000 0.001 0.000 0.000 0.000 rest 0.025 <T> -0.996 dimer +0.000 bond mean -0.253
+T_N16_j0.7_d32L4_tm8_s2: rel_err 5.01e-04 weights 0.999 0.000 0.000 0.000 0.000 0.000 rest 0.001 <T> -1.000 dimer +0.000 bond mean -0.238
+T_N16_j0.7_d32L4_tm8_s3: rel_err 1.18e-03 weights 0.997 0.000 0.000 0.000 0.000 0.000 rest 0.003 <T> -0.999 dimer +0.000 bond mean -0.239
+
+### translation projection chi=-1, 16 translations, d32L4
+levels E - E0: 0.0000 0.1480 2.1617 2.1706 2.1706 2.3734
+<T> of levels: -1.00 +1.00 -1.00 +0.38 +0.38 +1.00
+(E - E0) / |E0|: 0.00e+00 5.81e-03 8.48e-02 8.51e-02 8.51e-02 9.31e-02
+T_N16_j0.7_d32L4_tmfull_s0: rel_err 1.03e-03 weights 0.998 0.000 0.000 0.000 0.000 0.000 rest 0.002 <T> -1.000 dimer +0.000 bond mean -0.239
+T_N16_j0.7_d32L4_tmfull_s1: rel_err 4.91e-04 weights 0.999 0.000 0.000 0.000 0.000 0.000 rest 0.001 <T> -1.000 dimer -0.000 bond mean -0.238
+T_N16_j0.7_d32L4_tmfull_r1_s0: rel_err 5.52e-02 weights 0.619 0.000 0.000 0.000 0.000 0.000 rest 0.381 <T> -1.000 dimer +0.000 bond mean -0.348
+T_N16_j0.7_d32L4_tmfull_r1_s1: rel_err 2.91e-03 weights 0.994 0.000 0.000 0.000 0.000 0.000 rest 0.006 <T> -1.000 dimer +0.000 bond mean -0.245
+
+### translation projection chi=-1, 2 translations, d64L6
+levels E - E0: 0.0000 0.1480 2.1617 2.1706 2.1706 2.3734
+<T> of levels: -1.00 +1.00 -1.00 +0.38 +0.38 +1.00
+(E - E0) / |E0|: 0.00e+00 5.81e-03 8.48e-02 8.51e-02 8.51e-02 9.31e-02
+T_N16_j0.7_d64L6_tm_lrdecay_s0: rel_err 1.02e-02 weights 0.937 0.000 0.001 0.000 0.001 0.000 rest 0.060 <T> -0.980 dimer -0.000 bond mean -0.258
+T_N16_j0.7_d64L6_tm_lrdecay_s1: rel_err 1.72e-03 weights 0.995 0.000 0.001 0.000 0.000 0.000 rest 0.004 <T> -0.999 dimer -0.000 bond mean -0.239
+T_N16_j0.7_d64L6_tm_lrdecay_s2: rel_err 2.00e-03 weights 0.993 0.000 0.000 0.000 0.000 0.000 rest 0.006 <T> -0.998 dimer +0.000 bond mean -0.240
+T_N16_j0.7_d64L6_tm_s0: rel_err 2.97e-03 weights 0.990 0.000 0.000 0.000 0.000 0.000 rest 0.010 <T> -0.997 dimer -0.000 bond mean -0.242
+T_N16_j0.7_d64L6_tm_s1: rel_err 1.76e-03 weights 0.995 0.000 0.001 0.000 0.000 0.000 rest 0.004 <T> -0.999 dimer -0.000 bond mean -0.240
+T_N16_j0.7_d64L6_tm_s2: rel_err 2.71e-03 weights 0.990 0.000 0.001 0.000 0.000 0.000 rest 0.009 <T> -0.997 dimer +0.000 bond mean -0.241
+

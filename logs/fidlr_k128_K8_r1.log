@@ -1,0 +1,10 @@
+    0 rel_err 1.737e+00 var 1.881e+01 dtau 0.0232 infid_step 7.59e-03 eta 0.891 t 19s
+   20 rel_err 8.024e-01 var 4.358e+01 dtau 0.0152 infid_step 1.26e-03 eta 0.301 t 82s
+   40 rel_err 4.820e-01 var 2.260e+01 dtau 0.0211 infid_step 5.77e-03 eta 0.516 t 145s
+   60 rel_err 1.277e-01 var 5.133e+00 dtau 0.0400 infid_step 7.07e-03 eta 0.700 t 212s
+   80 rel_err 5.969e-03 var 3.327e-01 dtau 0.0400 infid_step 3.83e-04 eta 0.801 t 278s
+  100 rel_err 9.611e-05 var 7.129e-03 dtau 0.0400 infid_step 1.01e-05 eta 0.661 t 343s
+  120 rel_err 3.284e-06 var 3.853e-04 dtau 0.0400 infid_step 1.09e-07 eta 0.437 t 408s
+  140 rel_err 5.080e-07 var 6.155e-05 dtau 0.0400 infid_step 1.31e-08 eta 0.398 t 477s
+  160 rel_err 1.732e-07 var 2.365e-05 dtau 0.0400 infid_step 1.80e-09 eta 0.385 t 544s
+final rel_err 9.672728297339796e-08 outer steps 176 grad evals 46464

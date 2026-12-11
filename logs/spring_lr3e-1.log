@@ -1,0 +1,33 @@
+    0 rel_err 1.737e+00 var 1.881e+01 dtau 0.0232 infid_step 8.19e-03 eta 0.945 t 127s
+   20 rel_err 9.291e-01 var 6.264e+01 dtau 0.0127 infid_step 1.31e-01 eta 0.923 t 176s
+   40 rel_err 7.571e-01 var 4.758e+01 dtau 0.0146 infid_step 4.36e-02 eta 0.995 t 224s
+   60 rel_err 1.309e+00 var 1.868e+01 dtau 0.0233 infid_step 5.20e-02 eta 0.981 t 269s
+   80 rel_err 1.113e+00 var 2.763e+01 dtau 0.0191 infid_step 9.98e-04 eta 0.078 t 315s
+  100 rel_err 8.561e-01 var 2.461e+01 dtau 0.0203 infid_step 1.05e-02 eta 0.992 t 361s
+  120 rel_err 7.394e-01 var 3.226e+01 dtau 0.0177 infid_step 2.26e-02 eta 0.995 t 406s
+  140 rel_err 7.390e-01 var 2.860e+01 dtau 0.0188 infid_step 4.23e-03 eta 0.779 t 452s
+  160 rel_err 4.518e-01 var 2.645e+01 dtau 0.0195 infid_step 1.09e-02 eta 0.863 t 498s
+  180 rel_err 6.516e-01 var 4.279e+01 dtau 0.0154 infid_step 1.65e-03 eta 1.000 t 543s
+  200 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 6.31e-23 eta 0.068 t 589s
+  220 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 1.86e-26 eta -0.027 t 634s
+  240 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 3.76e-28 eta 0.118 t 679s
+  260 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 6.73e-30 eta 0.175 t 724s
+  280 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 6.91e-31 eta -0.553 t 769s
+  300 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 2.00e-31 eta 0.051 t 814s
+  320 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 4.13e-31 eta 0.049 t 859s
+/home/tohenry20109/RL_NQS/src/rlnqs/exact.py:204: RuntimeWarning: divide by zero encountered in scalar divide
+  return float(-(self.a @ d) / (nd * self.pa_norm)) if nd > 0 else 0.0
+  340 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 1.57e-31 eta -inf t 904s
+  360 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 3.86e-30 eta 0.021 t 947s
+  380 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 5.58e-32 eta 0.008 t 991s
+  400 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 6.23e-34 eta 0.043 t 1036s
+  420 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 2.49e-32 eta 0.027 t 1080s
+  440 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 3.26e-33 eta 0.020 t 1125s
+  460 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 1.24e-32 eta 0.013 t 1170s
+  480 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 1.23e-32 eta 0.012 t 1216s
+  500 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 6.28e-36 eta 0.009 t 1260s
+  520 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 2.85e-36 eta 0.009 t 1305s
+  540 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 1.50e-36 eta 0.008 t 1351s
+  560 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 8.78e-37 eta 0.008 t 1395s
+  580 rel_err 1.556e+00 var 1.200e+01 dtau 0.0290 infid_step 3.08e-33 eta 0.008 t 1439s
+final rel_err 1.5555555555555556 outer steps 600 grad evals 0

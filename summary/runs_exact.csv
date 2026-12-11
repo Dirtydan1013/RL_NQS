@@ -1,0 +1,63 @@
+run_list,tag,n_sites,j2,d_model,n_layers,n_params,method,seed,settings,steps,last_logged_step,last_rel_err,min_rel_err,step_below_1e-3,step_below_1e-5,last_gs_infid,grad_evals,time_s
+,fidreg_K32_lr1e-4_ckpt,12,0.5,32,4,34852,fidreg,0,K=32 lr=0.0001 eta_every=20 save_ckpt=True,600,599,2.013e-05,1.825e-05,162,,6.03e-05,19200,389.4
+,fidreg_K32_lr3e-4_eps1e-1,12,0.5,32,4,34852,fidreg,0,eps_tr=0.1 dtau_max=0.06 K=32 lr=0.0003 march_mode=diff eta_every=20,600,599,1.852e-05,8.005e-06,79,466,7.502e-05,19200,317.9
+,linreg_K32_lr3e-4_eps1e-1,12,0.5,32,4,34852,linreg,0,eps_tr=0.1 dtau_max=0.06 K=32 lr=0.0003 march_mode=diff eta_every=20,600,599,5.281e-05,2.373e-05,93,,0.0001943,19200,1429
+,sr_nores,12,0.5,32,4,34852,sr,0,no_residual=True eta_every=20 save_ckpt=True,600,599,0.3025,0.3025,,,0.8524,0,1253
+,sr_res,12,0.5,32,4,34852,sr,0,eta_every=20 save_ckpt=True,600,599,0.06196,0.06196,,,0.2782,0,1217
+first_order,adam_lr1e-3,12,0.5,32,4,34852,adam,0,,3000,2999,2.566e-05,2.418e-05,298,,7.458e-05,3000,365.5
+first_order,adam_lr1e-4,12,0.5,32,4,34852,adam,0,lr=0.0001,3000,2999,0.0002549,0.0002549,1949,,0.0007021,3000,358.7
+first_order,adam_lr3e-4,12,0.5,32,4,34852,adam,0,lr=0.0003,3000,2999,7.105e-05,7.105e-05,596,,0.0002117,3000,378.9
+first_order,cg_K4,12,0.5,32,4,34852,cg,0,K=4 eta_every=50,600,599,0.0001846,0.0001846,262,,0.0003942,4800,1778
+first_order,cg_K16,12,0.5,32,4,34852,cg,0,K=16 eta_every=50,600,599,1.221e-05,1.221e-05,228,,2.804e-05,19200,2320
+first_order,cg_K64,12,0.5,32,4,34852,cg,0,K=64 eta_every=50,600,599,0.001119,0.001119,,,0.01027,76800,3098
+first_order,fidreg_K8_lr1e-4,12,0.5,32,4,34852,fidreg,0,lr=0.0001 eta_every=50,600,599,0.0001126,8.015e-05,162,,0.000442,4800,307.5
+first_order,fidreg_K8_lr3e-4,12,0.5,32,4,34852,fidreg,0,lr=0.0003 eta_every=50,600,599,0.0002933,4.427e-05,163,,0.001121,4800,309.1
+first_order,fidreg_K8_lr3e-5,12,0.5,32,4,34852,fidreg,0,lr=3e-05 eta_every=50,600,599,0.00741,0.00741,,,0.02396,4800,305.2
+first_order,fidreg_K32_lr1e-4,12,0.5,32,4,34852,fidreg,0,K=32 lr=0.0001 eta_every=50,600,599,3.172e-05,1.852e-05,163,,0.0001126,19200,737.3
+first_order,fidreg_K32_lr1e-4_fresh,12,0.5,32,4,34852,fidreg,0,K=32 lr=0.0001 fresh_adam=True eta_every=50,600,599,0.0001169,9.278e-05,213,,0.0003482,19200,632.8
+first_order,fidreg_K32_lr3e-4,12,0.5,32,4,34852,fidreg,0,K=32 lr=0.0003 eta_every=50,600,599,1.621e-05,1.459e-05,149,,4.781e-05,19200,724.6
+first_order,fidreg_K32_lr3e-5,12,0.5,32,4,34852,fidreg,0,K=32 lr=3e-05 eta_every=50,600,599,2.436e-05,2.388e-05,149,,7.356e-05,19200,708.6
+first_order,pwo_K4_eps1e-3_lr1e-4,12,0.5,32,4,34852,pwo,0,K=4 lr=0.0001 eta_every=50,600,599,0.06456,0.06456,,,0.2731,2400,228.9
+first_order,pwo_K4_eps1e-3_lr3e-4,12,0.5,32,4,34852,pwo,0,K=4 lr=0.0003 eta_every=50,600,599,0.06273,0.06121,,,0.2776,2400,229
+first_order,pwo_K8_eps1e-2_lr1e-4,12,0.5,32,4,34852,pwo,0,lr=0.0001 pwo_eps=0.01 pwo_norm=joint eta_every=50,600,599,0.01098,0.004868,,,0.04004,4800,232.8
+first_order,pwo_K32_eps1e-2_lr1e-4,12,0.5,32,4,34852,pwo,0,K=32 lr=0.0001 pwo_eps=0.01 pwo_norm=joint eta_every=50,600,599,0.01699,0.002805,,,0.07304,19200,445.6
+isolate,cg_K16_eps1e-1,12,0.5,32,4,34852,cg,0,eps_tr=0.1 dtau_max=0.06 K=16 march_mode=diff eta_every=20,600,599,2.459e-05,2.459e-05,234,,5.043e-05,19200,1586
+isolate,linreg_K8_lr3e-4,12,0.5,32,4,34852,linreg,0,lr=0.0003 march_mode=diff eta_every=20,600,599,0.09811,0.0001008,171,,0.3613,4800,1526
+isolate,linreg_K32_lr1e-4,12,0.5,32,4,34852,linreg,0,K=32 lr=0.0001 march_mode=diff eta_every=20,600,599,5.894e-05,3.072e-05,233,,0.0002127,19200,1546
+isolate,linreg_K32_lr3e-4,12,0.5,32,4,34852,linreg,0,K=32 lr=0.0003 march_mode=diff eta_every=20,600,599,0.001857,0.0001668,455,,0.008199,19200,1549
+kfac,blockdiag_lam1e-2,12,0.5,32,4,34852,blockdiag,0,lam_rel=0.01 march_mode=diff eta_every=20,600,599,0.4582,0.4582,,,0.972,0,2704
+kfac,blockdiag_lam1e-3,12,0.5,32,4,34852,blockdiag,0,lam_rel=0.001 march_mode=diff eta_every=20,600,599,0.2196,0.2196,,,0.752,0,2717
+kfac,blockdiag_lam1e-4,12,0.5,32,4,34852,blockdiag,0,lam_rel=0.0001 march_mode=diff eta_every=20,600,599,0.4029,0.4004,,,0.939,0,2722
+kfac,blockdiag_lam1e-6,12,0.5,32,4,34852,blockdiag,0,march_mode=diff eta_every=20,600,599,0.5492,0.5492,,,0.9988,0,2718
+kfac,fidlr_k64_K8_r1,12,0.5,32,4,34852,fidlr,0,lr=0.0003 march_mode=diff eta_every=20,600,472,9.959e-08,9.959e-08,85,121,3.27e-07,64328,1462
+kfac,fidlr_k64_K8_r10,12,0.5,32,4,34852,fidlr,0,lr=0.0003 refresh_every=10 eta_every=20,600,599,1.777e-07,1.757e-07,161,199,4.813e-07,12480,350.2
+kfac,fidlr_k64_K8_r50,12,0.5,32,4,34852,fidlr,0,lr=0.0003 refresh_every=50 eta_every=20,600,599,0.6032,4.13e-07,146,227,0.9656,6336,238.5
+kfac,fidlr_k64_K32_r10,12,0.5,32,4,34852,fidlr,0,K=32 lr=0.0003 refresh_every=10 eta_every=20,600,402,9.886e-08,9.886e-08,109,145,4.152e-07,18144,450.4
+kfac,fidlr_k128_K8_r1,12,0.5,32,4,34852,fidlr,0,lowrank_k=128 march_mode=diff eta_every=20,600,175,9.673e-08,9.673e-08,90,113,4.951e-07,46464,594.5
+kfac,fidlr_k128_K8_r10,12,0.5,32,4,34852,fidlr,0,lowrank_k=128 refresh_every=10 eta_every=20,600,254,9.863e-08,9.863e-08,139,168,4.245e-07,8696,162.7
+kfac,fidlr_k128_K8_r50,12,0.5,32,4,34852,fidlr,0,lowrank_k=128 refresh_every=50 eta_every=20,600,599,1.48,1.206e-07,357,405,1,7872,293.6
+march2,march_var_lr1e0,12,0.5,32,4,34852,march,0,jasr_lr=1.0 eta_every=20,600,31,0.8889,0.7782,,,1,0,220
+march2,march_var_lr3e-1,12,0.5,32,4,34852,march,0,jasr_lr=0.3 eta_every=20,600,599,0.01263,0.0001331,272,,0.04136,0,1667
+march2,robustsr_lr1e-1,12,0.5,32,4,34852,march,0,spring_mu=-1.0 march_beta=-1.0 jasr_lr=0.1 eta_every=20,600,599,0.001757,0.001504,,,0.004342,0,1483
+march2,robustsr_lr3e-1,12,0.5,32,4,34852,march,0,spring_mu=-1.0 march_beta=-1.0 jasr_lr=0.3 eta_every=20,600,599,0.3156,0.05746,,,0.9335,0,1489
+march2,spring_lr1e-1,12,0.5,32,4,34852,march,0,march_beta=-1.0 jasr_lr=0.1 eta_every=20,600,599,0.03837,1.188e-05,203,,0.1137,0,1489
+march2,spring_lr3e-1,12,0.5,32,4,34852,march,0,march_beta=-1.0 jasr_lr=0.3 eta_every=20,600,599,1.556,0.4064,,,1,0,1481
+refbase,adam_ref_onecycle,12,0.5,32,4,34852,adam,0,lr=0.0003 onecycle_steps=10000,10000,9999,2.196e-05,2.196e-05,1396,,5.511e-05,10000,881.2
+refbase,march_diff_lr1e-2,12,0.5,32,4,34852,march,0,march_mode=diff eta_every=20,600,599,0.5943,0.5943,,,0.9947,0,1727
+refbase,march_diff_lr3e-2,12,0.5,32,4,34852,march,0,march_mode=diff jasr_lr=0.03 eta_every=20,600,599,0.0007662,1.467e-05,539,,0.0008316,0,1862
+refbase,march_var_lr1e-1,12,0.5,32,4,34852,march,0,jasr_lr=0.1 eta_every=20,600,599,0.001569,5.662e-06,250,534,0.002629,0,2125
+refbase,march_var_lr1e-2,12,0.5,32,4,34852,march,0,eta_every=20,600,599,0.7276,0.7276,,,0.9993,0,2135
+refbase,march_var_lr3e-2,12,0.5,32,4,34852,march,0,jasr_lr=0.03 eta_every=20,600,599,0.0005547,0.0005547,597,,0.005609,0,2140
+refbase,march_var_lr3e-3,12,0.5,32,4,34852,march,0,jasr_lr=0.003 eta_every=20,600,599,1.562,1.562,,,1,0,2139
+refbase,pwo_ref_const,12,0.5,32,4,34852,pwo,0,K=4 lr=0.0001,10000,9999,0.002955,0.0005308,1793,,0.01262,40000,696.5
+refbase,pwo_ref_onecycle,12,0.5,32,4,34852,pwo,0,K=4 lr=0.0001 onecycle_steps=40000,10000,9999,3.763e-05,3.763e-05,2221,,9.406e-05,40000,1020
+refbase,robustsr_lr1e-2,12,0.5,32,4,34852,march,0,spring_mu=-1.0 march_beta=-1.0 eta_every=20,600,599,0.2862,0.2862,,,0.9708,0,1737
+refbase,robustsr_lr3e-2,12,0.5,32,4,34852,march,0,spring_mu=-1.0 march_beta=-1.0 jasr_lr=0.03 eta_every=20,600,599,0.000569,0.000329,362,,0.001044,0,1856
+refbase,spring_lr1e-2,12,0.5,32,4,34852,march,0,march_beta=-1.0 eta_every=20,600,599,0.5522,0.5522,,,0.9929,0,1749
+refbase,spring_lr3e-2,12,0.5,32,4,34852,march,0,march_beta=-1.0 jasr_lr=0.03 eta_every=20,600,599,0.0006701,9.341e-06,510,525,0.000591,0,1867
+sr_shift,sr_lam1e-3,12,0.5,32,4,34852,sr,0,lam_rel=0.001 eta_every=20 save_ckpt=True,600,599,0.0001454,0.0001454,337,,0.0004263,0,1914
+sr_shift,sr_lam1e-4,12,0.5,32,4,34852,sr,0,lam_rel=0.0001 eta_every=20 save_ckpt=True,600,599,0.4213,0.4213,,,0.961,0,1840
+sr_shift,sr_lam1e-6,12,0.5,32,4,34852,sr,0,eta_every=20 save_ckpt=True,600,599,0.06029,0.06029,,,0.289,0,1863
+sr_shift,sr_lam1e-8,12,0.5,32,4,34852,sr,0,lam_rel=1e-08 eta_every=20 save_ckpt=True,600,599,0.0629,0.0629,,,0.28,0,1861
+sr_shift,sr_lam1e-10,12,0.5,32,4,34852,sr,0,lam_rel=1e-10 eta_every=20 save_ckpt=True,600,42,1.556,1.132,,,1,0,362.3
+sr_shift,sr_lam1e-12,12,0.5,32,4,34852,sr,0,lam_rel=1e-12 eta_every=20 save_ckpt=True,600,2,1.111,1.111,,,1,0,232.2

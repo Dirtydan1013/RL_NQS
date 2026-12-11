@@ -1,0 +1,30 @@
+E1114 07:42:00.935863 1075866 slow_operation_alarm.cc:74] 
+********************************
+[Compiling module jit_run for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+E1114 07:42:21.682434 1075105 slow_operation_alarm.cc:141] The operation took 2m20.746681037s
+
+********************************
+[Compiling module jit_run for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+    0 E 2.22411+-0.14743 rel_err 1.085e+00 var 7.723e+01 dtau 0.0114 train_res 0.078 val_res 0.080 mass 0.998/1.003 distinct 1901 ess 3472 lr 3.0e-04 t 830s
+   20 E -22.29486+-0.03493 rel_err 7.223e-02 var 6.961e+00 dtau 0.0381 train_res 0.338 val_res 0.376 mass 1.002/1.001 distinct 1900 ess 3505 lr 3.0e-04 t 859s
+   40 E -23.73921+-0.01461 rel_err 1.113e-02 var 1.367e+00 dtau 0.0400 train_res 0.651 val_res 0.739 mass 1.000/1.001 distinct 1454 ess 3136 lr 3.0e-04 t 889s
+   60 E -23.95198+-0.00744 rel_err 1.868e-03 var 3.912e-01 dtau 0.0400 train_res 1.825 val_res 1.806 mass 1.000/1.002 distinct 1411 ess 2936 lr 3.0e-04 t 921s
+   80 E -23.98474+-0.00487 rel_err 6.634e-04 var 1.585e-01 dtau 0.0400 train_res 1.068 val_res 1.168 mass 1.000/1.000 distinct 1378 ess 2925 lr 3.0e-04 t 962s
+  100 E -23.98894+-0.00374 rel_err 4.048e-04 var 9.076e-02 dtau 0.0400 train_res 1.110 val_res 1.116 mass 1.000/1.000 distinct 1390 ess 2872 lr 3.0e-04 t 993s
+  120 E -23.98855+-0.00575 rel_err 5.762e-04 var 1.663e-01 dtau 0.0400 train_res 0.660 val_res 0.754 mass 1.000/1.000 distinct 1416 ess 2830 lr 3.0e-04 t 1023s
+  140 E -23.98547+-0.00730 rel_err 7.430e-04 var 2.317e-01 dtau 0.0400 train_res 0.779 val_res 0.864 mass 1.000/1.000 distinct 1386 ess 2905 lr 3.0e-04 t 1054s
+  160 E -23.99565+-0.00371 rel_err 2.066e-04 var 6.353e-02 dtau 0.0400 train_res 0.640 val_res 0.767 mass 1.000/1.000 distinct 1383 ess 2879 lr 3.0e-04 t 1085s
+  180 E -23.99334+-0.00272 rel_err 1.828e-04 var 4.027e-02 dtau 0.0400 train_res 0.716 val_res 0.754 mass 1.000/1.000 distinct 1398 ess 2880 lr 3.0e-04 t 1120s
+  200 E -23.99579+-0.00181 rel_err 1.002e-04 var 2.159e-02 dtau 0.0400 train_res 0.864 val_res 0.936 mass 1.000/1.000 distinct 1390 ess 2879 lr 3.0e-04 t 1150s
+  220 E -23.99304+-0.00320 rel_err 1.888e-04 var 4.897e-02 dtau 0.0400 train_res 0.772 val_res 0.850 mass 1.000/1.000 distinct 1367 ess 2935 lr 3.0e-04 t 1181s
+  240 E -23.99912+-0.00209 rel_err 1.052e-04 var 2.270e-02 dtau 0.0400 train_res 0.693 val_res 0.688 mass 1.000/1.000 distinct 1389 ess 2908 lr 3.0e-04 t 1223s
+  260 E -22.32831+-0.04989 rel_err 7.208e-02 var 1.512e+01 dtau 0.0258 train_res 0.816 val_res 0.832 mass 1.002/1.000 distinct 1223 ess 2849 lr 3.0e-04 t 1276s
+  280 E -23.16004+-0.03720 rel_err 3.380e-02 var 7.365e+00 dtau 0.0370 train_res 0.924 val_res 0.932 mass 1.000/1.000 distinct 1331 ess 2880 lr 3.0e-04 t 1352s
+  300 E -23.71741+-0.02770 rel_err 1.419e-02 var 3.917e+00 dtau 0.0400 train_res 0.908 val_res 0.890 mass 1.000/1.000 distinct 1344 ess 2898 lr 3.0e-04 t 1427s
+  320 E -23.90808+-0.01800 rel_err 6.028e-03 var 1.811e+00 dtau 0.0400 train_res 0.930 val_res 0.958 mass 1.000/1.000 distinct 1404 ess 2866 lr 3.0e-04 t 1503s
+  340 E -23.92522+-0.01278 rel_err 3.455e-03 var 7.655e-01 dtau 0.0400 train_res 0.913 val_res 0.968 mass 1.000/1.000 distinct 1379 ess 2881 lr 3.0e-04 t 1578s
+  360 E -23.95219+-0.01005 rel_err 1.473e-03 var 4.066e-01 dtau 0.0400 train_res 0.712 val_res 0.661 mass 0.999/1.000 distinct 1395 ess 2872 lr 3.0e-04 t 1653s
+  380 E -23.99448+-0.00433 rel_err 2.498e-04 var 7.923e-02 dtau 0.0400 train_res 0.852 val_res 0.910 mass 1.000/1.000 distinct 1379 ess 2859 lr 3.0e-04 t 1728s
+final {'rel_err': 9.986470028788808e-05, 'gs_infid': 0.00045584752642080506} outer steps 400 grad evals 12800 rejected 0 fallback 0 backtracks 0

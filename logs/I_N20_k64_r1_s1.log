@@ -1,0 +1,21 @@
+    0 E 3.85371+-0.33669 rel_err 1.121e+00 var 1.036e+02 dtau 0.0099 train_res 0.093 val_res 0.115 mass 0.998/0.997 distinct 849 ess 898 lr 1.0e-03 t 399s
+   20 E -28.51107+-0.06492 rel_err 5.194e-02 var 5.625e+00 dtau 0.0400 train_res 0.495 val_res 0.710 mass 1.005/1.003 distinct 915 ess 879 lr 1.0e-03 t 554s
+   40 E -29.71768+-0.03539 rel_err 8.778e-03 var 1.541e+00 dtau 0.0400 train_res 0.463 val_res 1.293 mass 0.999/0.999 distinct 911 ess 760 lr 1.0e-03 t 757s
+   60 E -29.95204+-0.01925 rel_err 1.518e-03 var 4.739e-01 dtau 0.0400 train_res 0.550 val_res 1.491 mass 0.999/0.998 distinct 873 ess 731 lr 1.0e-03 t 950s
+   80 E -29.96808+-0.01319 rel_err 4.784e-04 var 2.139e-01 dtau 0.0400 train_res 0.516 val_res 1.419 mass 0.999/1.001 distinct 874 ess 712 lr 1.0e-03 t 1138s
+  100 E -29.92060+-0.02666 rel_err 3.941e-03 var 3.047e+00 dtau 0.0400 train_res 0.865 val_res 1.157 mass 1.001/0.997 distinct 848 ess 731 lr 1.0e-03 t 1326s
+  120 E -29.98478+-0.00822 rel_err 1.070e-03 var 1.611e-01 dtau 0.0400 train_res 772.722 val_res 254.634 mass 0.887/0.933 distinct 842 ess 682 lr 1.0e-03 t 1514s
+  140 E -29.99920+-0.00162 rel_err 3.324e-05 var 3.760e-03 dtau 0.0400 train_res 0.615 val_res 0.836 mass 1.000/1.000 distinct 837 ess 712 lr 1.0e-03 t 1672s
+  160 E -29.99987+-0.00067 rel_err 4.069e-06 var 5.125e-04 dtau 0.0400 train_res 0.742 val_res 1.159 mass 1.000/1.000 distinct 802 ess 726 lr 1.0e-03 t 1789s
+  180 E -30.00054+-0.00051 rel_err 1.675e-06 var 2.581e-04 dtau 0.0400 train_res 1.254 val_res 1.416 mass 1.000/1.000 distinct 812 ess 708 lr 1.0e-03 t 1892s
+  200 E -29.99979+-0.00029 rel_err 1.015e-06 var 1.211e-04 dtau 0.0400 train_res 5076638.319 val_res 5624199.794 mass 0.017/0.020 distinct 813 ess 717 lr 1.0e-03 t 1995s
+  220 E -30.00055+-0.00028 rel_err 1.015e-06 var 1.167e-04 dtau 0.0400 train_res 3900256.657 val_res 4909496.863 mass 0.654/0.657 distinct 825 ess 713 lr 1.0e-03 t 2098s
+  240 E -30.00014+-0.00028 rel_err 1.015e-06 var 9.668e-05 dtau 0.0400 train_res 6415589.626 val_res 5676507.826 mass 0.058/0.076 distinct 809 ess 724 lr 1.0e-03 t 2201s
+  260 E -30.00044+-0.00027 rel_err 1.015e-06 var 1.059e-04 dtau 0.0400 train_res 5726343.312 val_res 4745681.830 mass 0.005/0.007 distinct 801 ess 735 lr 1.0e-03 t 2304s
+  280 E -29.99434+-0.00739 rel_err 1.614e-04 var 4.633e-02 dtau 0.0400 train_res 13284.387 val_res 13357.476 mass 0.010/0.013 distinct 817 ess 713 lr 1.0e-03 t 2407s
+  300 E -29.99553+-0.00733 rel_err 1.614e-04 var 4.586e-02 dtau 0.0400 train_res 13522.657 val_res 13618.676 mass 0.007/0.009 distinct 818 ess 707 lr 1.0e-03 t 2490s
+  320 E -30.01059+-0.00715 rel_err 1.614e-04 var 4.407e-02 dtau 0.0400 train_res 13967.343 val_res 13184.384 mass 0.028/0.004 distinct 806 ess 707 lr 1.0e-03 t 2559s
+  340 E -29.99902+-0.00706 rel_err 1.614e-04 var 4.277e-02 dtau 0.0400 train_res 14360.672 val_res 13905.942 mass 0.001/0.013 distinct 810 ess 710 lr 1.0e-03 t 2628s
+  360 E -30.01612+-0.00710 rel_err 1.614e-04 var 4.367e-02 dtau 0.0400 train_res 14307.097 val_res 13489.697 mass 0.035/0.094 distinct 820 ess 717 lr 1.0e-03 t 2696s
+  380 E -29.99093+-0.00763 rel_err 1.614e-04 var 4.890e-02 dtau 0.0400 train_res 12557.202 val_res 13130.146 mass 0.049/0.017 distinct 809 ess 720 lr 1.0e-03 t 2765s
+final {'rel_err': 0.00016141270072829168, 'gs_infid': 0.0006925005479839763} outer steps 400 grad evals 121600 rejected 214 fallback 0 backtracks 0

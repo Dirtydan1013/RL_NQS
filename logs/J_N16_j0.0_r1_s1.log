@@ -1,0 +1,12 @@
+    0 E 13.83754+-0.09179 rel_err 1.485e+00 var 8.627e+00 var_I/var 0.00 max_mz 0.50 flip 0.58 neg 0.00 dtau 0.0342/0.0342 train_res 0.229 val_res nan mass 0.999/nan distinct 601 ess 1024 lr 3.0e-04 t 20s
+   20 E 3.11669+-0.20281 rel_err 1.107e+00 var 4.212e+01 var_I/var 0.01 max_mz 0.74 flip 0.02 neg 0.00 dtau 0.0155/0.0155 train_res 0.663 val_res nan mass 0.997/nan distinct 286 ess 1024 lr 3.0e-04 t 47s
+   40 E -3.36910+-0.04568 rel_err 8.833e-01 var 2.137e+00 var_I/var 0.04 max_mz 0.99 flip 0.00 neg 0.00 dtau 0.0400/0.0400 train_res 7.583 val_res nan mass 0.765/nan distinct 51 ess 1024 lr 3.0e-04 t 74s
+   60 E -6.35588+-0.07486 rel_err 7.766e-01 var 5.739e+00 var_I/var 0.26 max_mz 1.00 flip 0.00 neg 0.64 dtau 0.0400/0.0400 train_res 0.118 val_res nan mass 0.996/nan distinct 53 ess 1024 lr 3.0e-04 t 102s
+   80 E -15.23122+-0.16337 rel_err 4.729e-01 var 2.733e+01 var_I/var 0.14 max_mz 1.00 flip 0.00 neg 0.51 dtau 0.0192/0.0192 train_res 0.097 val_res nan mass 1.008/nan distinct 90 ess 1024 lr 3.0e-04 t 129s
+  100 E -21.99778+-0.12409 rel_err 2.312e-01 var 1.577e+01 var_I/var 0.15 max_mz 1.00 flip 0.01 neg 0.51 dtau 0.0253/0.0253 train_res 0.101 val_res nan mass 1.004/nan distinct 177 ess 1024 lr 3.0e-04 t 156s
+  120 E -26.58230+-0.05932 rel_err 6.930e-02 var 3.604e+00 var_I/var 0.33 max_mz 0.96 flip 0.08 neg 0.49 dtau 0.0400/0.0400 train_res 0.322 val_res nan mass 0.997/nan distinct 296 ess 1024 lr 3.0e-04 t 175s
+  140 E -28.15619+-0.05522 rel_err 1.693e-02 var 3.122e+00 var_I/var 0.22 max_mz 0.46 flip 0.61 neg 0.49 dtau 0.0400/0.0400 train_res 0.318 val_res nan mass 1.006/nan distinct 476 ess 1024 lr 3.0e-04 t 192s
+  160 E -28.43835+-0.03386 rel_err 4.874e-03 var 1.174e+00 var_I/var 0.19 max_mz 0.23 flip 0.88 neg 0.50 dtau 0.0400/0.0400 train_res 0.372 val_res nan mass 1.000/nan distinct 540 ess 1024 lr 3.0e-04 t 211s
+  180 E -28.49367+-0.02178 rel_err 1.967e-03 var 4.858e-01 var_I/var 0.25 max_mz 0.12 flip 0.97 neg 0.50 dtau 0.0400/0.0400 train_res 2.996 val_res nan mass 0.999/nan distinct 554 ess 1024 lr 3.0e-04 t 238s
+  200 E -28.52050+-0.02017 rel_err 1.203e-03 var 4.164e-01 var_I/var 0.23 max_mz 0.08 flip 0.99 neg 0.50 dtau 0.0400/0.0400 train_res 0.476 val_res nan mass 1.000/nan distinct 559 ess 1024 lr 3.0e-04 t 265s
+final {'rel_err': 0.0009016055716790033, 'gs_infid': 0.0040412830458194104, 'max_mz': 0.04819173240864941, 'flip_amp': 0.9948604256471574, 'neg_w': 0.4962482907762223} outer steps 211 grad evals 6752 rejected 0 fallback 0 backtracks 0

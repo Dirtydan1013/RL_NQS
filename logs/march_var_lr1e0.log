@@ -1,0 +1,14 @@
+    0 rel_err 1.737e+00 var 1.881e+01 dtau 0.0232 infid_step 1.08e-01 eta 0.945 t 126s
+   20 rel_err 9.741e-01 var 3.175e+01 dtau 0.0178 infid_step 9.01e-01 eta 0.979 t 186s
+/home/tohenry20109/RL_NQS/src/rlnqs/exact.py:146: RuntimeWarning: overflow encountered in square
+  "var": float(np.sum(p * np.abs(adv) ** 2)),
+/home/tohenry20109/RL_NQS/src/rlnqs/exact.py:146: RuntimeWarning: invalid value encountered in multiply
+  "var": float(np.sum(p * np.abs(adv) ** 2)),
+/home/tohenry20109/RL_NQS/src/rlnqs/exact.py:138: RuntimeWarning: overflow encountered in divide
+  adv = hpsi / psi - e
+/home/tohenry20109/RL_NQS/src/rlnqs/exact.py:156: RuntimeWarning: invalid value encountered in multiply
+  a = np.concatenate([np.sqrt(p) * adv.real, np.sqrt(p) * adv.imag])
+/home/tohenry20109/RL_NQS/src/rlnqs/exact.py:127: RuntimeWarning: invalid value encountered in divide
+  return psi / np.linalg.norm(psi)
+non-finite parameters, stopping
+final rel_err 0.8888892276774278 outer steps 32 grad evals 0

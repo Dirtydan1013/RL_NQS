@@ -1,0 +1,10 @@
+    0 E 18.68916+-0.12587 rel_err 1.782e+00 var 1.622e+01 var_I/var 0.00 max_mz 0.92 flip 0.11 neg 0.00 dtau 0.0015/0.0400 train_res 10.929 val_res nan mass 0.999/nan distinct 364 ess 1024 lr 3.0e-04 t 216s
+   20 E 9.72415+-0.23767 rel_err 1.411e+00 var 5.784e+01 var_I/var 0.31 max_mz 0.98 flip 0.02 neg 0.04 dtau 0.0113/0.0166 train_res 0.285 val_res nan mass 1.002/nan distinct 182 ess 1024 lr 3.0e-04 t 223s
+   40 E -4.13055+-0.15486 rel_err 8.241e-01 var 2.456e+01 var_I/var 0.26 max_mz 1.00 flip 0.00 neg 0.37 dtau 0.0203/0.0203 train_res 0.311 val_res nan mass 0.990/nan distinct 94 ess 1024 lr 3.0e-04 t 233s
+   60 E -12.25842+-0.16044 rel_err 4.882e-01 var 2.636e+01 var_I/var 0.28 max_mz 0.98 flip 0.00 neg 0.44 dtau 0.0196/0.0196 train_res 0.315 val_res nan mass 0.996/nan distinct 186 ess 1024 lr 3.0e-04 t 243s
+   80 E -19.35423+-0.11162 rel_err 1.909e-01 var 1.276e+01 var_I/var 0.50 max_mz 0.95 flip 0.05 neg 0.50 dtau 0.0281/0.0281 train_res 0.365 val_res nan mass 0.997/nan distinct 194 ess 1024 lr 3.0e-04 t 252s
+  100 E -23.43438+-0.05116 rel_err 2.083e-02 var 2.680e+00 var_I/var 0.19 max_mz 0.34 flip 0.85 neg 0.50 dtau 0.0400/0.0400 train_res 0.389 val_res nan mass 0.997/nan distinct 278 ess 1024 lr 3.0e-04 t 262s
+  120 E -23.92477+-0.02746 rel_err 3.743e-03 var 7.721e-01 var_I/var 0.22 max_mz 0.06 flip 0.99 neg 0.50 dtau 0.0400/0.0400 train_res 0.544 val_res nan mass 1.000/nan distinct 256 ess 1024 lr 3.0e-04 t 272s
+  140 E -23.92408+-0.02968 rel_err 1.920e-03 var 9.019e-01 var_I/var 0.18 max_mz 0.02 flip 1.00 neg 0.50 dtau 0.0400/0.0400 train_res 0.583 val_res nan mass 0.999/nan distinct 263 ess 1024 lr 3.0e-04 t 281s
+  160 E -23.97235+-0.01688 rel_err 7.993e-04 var 2.917e-01 var_I/var 0.13 max_mz 0.01 flip 1.00 neg 0.50 dtau 0.0400/0.0400 train_res 0.504 val_res nan mass 0.999/nan distinct 253 ess 1024 lr 3.0e-04 t 291s
+final {'rel_err': 0.0007553142716331468, 'gs_infid': 0.002492516817391266, 'max_mz': 0.00770584729997755, 'flip_amp': 0.9994616265255819, 'neg_w': 0.49997861034889485} outer steps 161 grad evals 5152 rejected 0 fallback 0 backtracks 0

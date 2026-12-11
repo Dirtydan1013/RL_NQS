@@ -1,0 +1,23 @@
+W1113 15:52:40.626922 1002803 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+    0 rel_err 1.737e+00 var 1.881e+01 dtau 0.0232 infid_step 7.33e-03 eta 0.913 t 22s
+   20 rel_err 8.763e-01 var 5.550e+01 dtau 0.0135 infid_step 2.67e-03 eta 0.518 t 47s
+   40 rel_err 6.959e-01 var 4.087e+01 dtau 0.0157 infid_step 1.61e-03 eta 0.485 t 73s
+   60 rel_err 3.403e-01 var 1.580e+01 dtau 0.0253 infid_step 4.24e-03 eta 0.659 t 100s
+   80 rel_err 6.705e-02 var 2.495e+00 dtau 0.0400 infid_step 3.43e-03 eta 0.896 t 131s
+  100 rel_err 3.402e-03 var 1.459e-01 dtau 0.0400 infid_step 2.06e-04 eta 0.884 t 155s
+  120 rel_err 1.777e-04 var 8.770e-03 dtau 0.0400 infid_step 9.41e-06 eta 0.825 t 178s
+  140 rel_err 1.656e-05 var 1.428e-03 dtau 0.0400 infid_step 6.82e-07 eta 0.667 t 198s
+  160 rel_err 4.345e-06 var 4.697e-04 dtau 0.0400 infid_step 7.24e-08 eta 0.587 t 218s
+  180 rel_err 3.583e-06 var 6.518e-04 dtau 0.0400 infid_step 5.53e-07 eta 0.748 t 238s
+  200 rel_err 1.625e-06 var 2.484e-04 dtau 0.0400 infid_step 1.27e-07 eta 0.691 t 256s
+  220 rel_err 9.361e-07 var 1.523e-04 dtau 0.0400 infid_step 1.37e-07 eta 0.694 t 275s
+  240 rel_err 4.899e-07 var 6.095e-05 dtau 0.0400 infid_step 6.20e-10 eta 0.648 t 293s
+  260 rel_err 4.785e-07 var 8.241e-05 dtau 0.0400 infid_step 3.69e-08 eta 0.648 t 313s
+  280 rel_err 2.650e-07 var 3.454e-05 dtau 0.0400 infid_step 1.60e-06 eta -0.115 t 332s
+  300 rel_err 2.140e-07 var 2.861e-05 dtau 0.0400 infid_step 1.54e-09 eta 0.408 t 352s
+  320 rel_err 1.973e-07 var 2.598e-05 dtau 0.0400 infid_step 1.79e-10 eta 0.555 t 372s
+  340 rel_err 1.329e-06 var 2.980e-04 dtau 0.0400 infid_step 5.12e-07 eta 0.920 t 392s
+  360 rel_err 1.394e-07 var 1.873e-05 dtau 0.0400 infid_step 1.30e-09 eta 0.374 t 412s
+  380 rel_err 1.213e-07 var 1.639e-05 dtau 0.0400 infid_step 4.91e-09 eta 0.137 t 432s
+  400 rel_err 1.074e-07 var 1.468e-05 dtau 0.0400 infid_step 7.16e-10 eta 0.382 t 449s
+final rel_err 9.886059773281077e-08 outer steps 403 grad evals 18144

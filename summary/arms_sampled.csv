@@ -1,0 +1,171 @@
+run_list,arm,n_sites,j2,n_params,method,settings,steps,n_runs,n_below_1e-2,n_below_1e-3,n_below_1e-4,median_step_below_1e-3,final_rel_err_min,final_rel_err_median,final_rel_err_max
+stepA,A_adam_lr1e-3,12,0.5,34852,adam,lr=0.001,3000,1,1,1,1,1010,5.933e-05,5.933e-05,5.933e-05
+stepA,A_blockdiag_lam1e-3,12,0.5,34852,blockdiag,,600,1,0,0,0,,0.7779,0.7779,0.7779
+stepA,A_cg_K16,12,0.5,34852,cg,K=16,600,1,0,0,0,,0.1535,0.1535,0.1535
+stepA,A_cg_K16_M256,12,0.5,34852,cg,n_samples=256 K=16,600,1,0,0,0,,0.1062,0.1062,0.1062
+stepA,A_cg_K16_M4096,12,0.5,34852,cg,n_samples=4096 K=16,600,1,0,0,0,,0.06198,0.06198,0.06198
+stepA,A_fidlr_k64_r10,12,0.5,34852,fidlr,refresh_every=10,600,1,0,0,0,,0.7225,0.7225,0.7225
+stepA,A_fidlr_k128_r1,12,0.5,34852,fidlr,lr=0.001 lowrank_k=128,600,1,0,0,0,,1.605,1.605,1.605
+stepA,A_fidlr_k128_r10,12,0.5,34852,fidlr,lr=0.001 lowrank_k=128 refresh_every=10,600,1,0,0,0,,0.1978,0.1978,0.1978
+stepA,A_fidlr_k128_r10_M256,12,0.5,34852,fidlr,n_samples=256 lr=0.001 lowrank_k=128 refresh_every=10,600,1,0,0,0,,0.1678,0.1678,0.1678
+stepA,A_fidlr_k128_r10_M4096,12,0.5,34852,fidlr,n_samples=4096 lr=0.001 lowrank_k=128 refresh_every=10,600,1,0,0,0,,0.4096,0.4096,0.4096
+stepA,A_fidlr_k128_r10_exactdirs,12,0.5,34852,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 lowrank_est=exact,600,1,1,1,0,380,0.7101,0.7101,0.7101
+stepA,A_fidreg_K8,12,0.5,34852,fidreg,,600,1,0,0,0,,0.2864,0.2864,0.2864
+stepA,A_fidreg_K32,12,0.5,34852,fidreg,K=32,600,1,1,1,0,210,0.000956,0.000956,0.000956
+stepA,A_fidreg_K32_M256,12,0.5,34852,fidreg,n_samples=256 K=32,600,1,0,0,0,,0.2163,0.2163,0.2163
+stepA,A_fidreg_K32_M4096,12,0.5,34852,fidreg,n_samples=4096 K=32,600,1,0,0,0,,0.6735,0.6735,0.6735
+stepA,A_march_lr1e-1,12,0.5,34852,march,,600,1,0,0,0,,0.207,0.207,0.207
+stepA,A_pwo_ref,12,0.5,34852,pwo,K=4 lr=0.0001 onecycle_steps=40000,10000,1,1,1,0,7000,0.0001362,0.0001362,0.0001362
+stepA,A_sr_lam1e-3,12,0.5,34852,sr,,600,1,0,0,0,,0.06292,0.06292,0.06292
+stepA,A_sr_lam1e-3_M256,12,0.5,34852,sr,n_samples=256,600,1,0,0,0,,0.2409,0.2409,0.2409
+stepA,A_sr_lam1e-3_M4096,12,0.5,34852,sr,n_samples=4096,600,1,0,0,0,,0.1237,0.1237,0.1237
+stepA16,A_N16_budget,16,0.5,34980,fidreg,K=32 amp_ratio_auto=budget stop_at=0.001,600,8,8,8,0,320,0.0008541,0.0009297,0.001492
+stepA16,A_N16_ratchet,16,0.5,34980,fidreg,K=32 amp_ratio_auto=ratchet stop_at=0.001,600,8,7,7,0,240,0.0006457,0.0008023,0.004621
+stepA2,A2_fidlr_k64_r10,12,0.5,34852,fidlr,refresh_every=10 fixed_scale=True,600,1,0,0,0,,0.3237,0.3237,0.3237
+stepA2,A2_fidlr_k128_r10,12,0.5,34852,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 fixed_scale=True,600,1,1,0,0,,0.03911,0.03911,0.03911
+stepA2,A2_fidlr_k128_r10_M4096,12,0.5,34852,fidlr,n_samples=4096 lr=0.001 lowrank_k=128 refresh_every=10 fixed_scale=True,600,1,0,0,0,,0.2429,0.2429,0.2429
+stepA2,A2_fidlr_k128_r10_eps1e-3,12,0.5,34852,fidlr,eps_tr=0.001 lr=0.001 lowrank_k=128 refresh_every=10 fixed_scale=True,600,1,1,1,0,360,0.0002122,0.0002122,0.0002122
+stepA2,A2_fidreg_K8,12,0.5,34852,fidreg,fixed_scale=True,600,1,0,0,0,,0.2188,0.2188,0.2188
+stepA2,A2_fidreg_K32,12,0.5,34852,fidreg,K=32 fixed_scale=True,600,1,0,0,0,,0.03945,0.03945,0.03945
+stepA2,A2_fidreg_K32_M4096,12,0.5,34852,fidreg,n_samples=4096 K=32 fixed_scale=True,600,1,0,0,0,,0.0237,0.0237,0.0237
+stepA2,A2_fidreg_K32_eps1e-3,12,0.5,34852,fidreg,eps_tr=0.001 K=32 fixed_scale=True,600,1,1,1,0,550,0.001394,0.001394,0.001394
+stepA20,A_N20_budget,20,0.5,35108,fidreg,K=32 amp_ratio_auto=budget stop_at=0.001,600,8,6,6,0,360,0.0007657,0.001342,0.09196
+stepA20,A_N20_ratchet,20,0.5,35108,fidreg,K=32 amp_ratio_auto=ratchet stop_at=0.001,600,8,3,3,0,290,0.0006458,0.04091,0.594
+stepA3,A3_adam_lr1e-3_T2,12,0.5,34852,adam,lr=0.001 sample_temp=2.0,3000,1,1,1,1,310,4.1e-05,4.1e-05,4.1e-05
+stepA3,A3_cg_K16_T2,12,0.5,34852,cg,K=16 sample_temp=2.0,600,1,1,1,1,190,3.579e-05,3.579e-05,3.579e-05
+stepA3,A3_fidlr_k64_r10_T2,12,0.5,34852,fidlr,lr=0.001 refresh_every=10 sample_temp=2.0,600,1,0,0,0,,0.06007,0.06007,0.06007
+stepA3,A3_fidlr_k128_r10_T1.5,12,0.5,34852,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 sample_temp=1.5,600,1,1,1,1,110,0.01368,0.01368,0.01368
+stepA3,A3_fidlr_k128_r10_T2,12,0.5,34852,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 sample_temp=2.0,600,1,0,0,0,,0.0726,0.0726,0.0726
+stepA3,A3_fidlr_k128_r10_T3,12,0.5,34852,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 sample_temp=3.0,600,1,1,1,1,150,8.58e-08,8.58e-08,8.58e-08
+stepA3,A3_fidreg_K8_T2,12,0.5,34852,fidreg,sample_temp=2.0,600,1,1,1,1,200,0.0001399,0.0001399,0.0001399
+stepA3,A3_fidreg_K32_T1.5,12,0.5,34852,fidreg,K=32 sample_temp=1.5,600,1,1,1,1,120,8.518e-05,8.518e-05,8.518e-05
+stepA3,A3_fidreg_K32_T2,12,0.5,34852,fidreg,K=32 sample_temp=2.0,600,1,1,1,1,110,6.06e-05,6.06e-05,6.06e-05
+stepA3,A3_fidreg_K32_T3,12,0.5,34852,fidreg,K=32 sample_temp=3.0,600,1,1,1,1,140,2.19e-05,2.19e-05,2.19e-05
+stepA3,A3_march_lr1e-1_T2,12,0.5,34852,march,sample_temp=2.0,600,1,0,0,0,,0.02212,0.02212,0.02212
+stepA3,A3_sr_lam1e-3_T2,12,0.5,34852,sr,sample_temp=2.0,600,1,0,0,0,,0.111,0.111,0.111
+stepA4,adam_lr1e-3_T3,12,0.5,34852,adam,lr=0.001 sample_temp=3.0,3000,5,5,5,5,400,2.755e-05,3.724e-05,0.0001892
+stepA4,cg_K16_T3,12,0.5,34852,cg,K=16 sample_temp=3.0,600,5,2,2,2,250,1.895e-05,0.08539,0.1818
+stepA4,fidlr_k128_r10_T1,12,0.5,34852,fidlr,lr=0.001 lowrank_k=128 refresh_every=10,600,5,3,3,1,510,9.823e-05,0.07547,0.9006
+stepA4,fidlr_k128_r10_T2,12,0.5,34852,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 sample_temp=2.0,600,5,4,4,4,195,0.07036,0.4114,1.557
+stepA4,fidlr_k128_r10_T3,12,0.5,34852,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 sample_temp=3.0,600,5,5,5,5,240,8.376e-08,0.2753,1.577
+stepA4,fidreg_K32_T1,12,0.5,34852,fidreg,K=32,600,5,2,2,0,190,0.001049,0.08212,0.2348
+stepA4,fidreg_K32_T3,12,0.5,34852,fidreg,K=32 sample_temp=3.0,600,5,5,5,5,140,1.758e-05,2.373e-05,7.204e-05
+stepA4,march_lr1e-1_T3,12,0.5,34852,march,sample_temp=3.0,600,5,4,4,3,325,0.0001651,0.0009857,0.01424
+stepA4,sr_lam1e-3_T3,12,0.5,34852,sr,sample_temp=3.0,600,5,1,0,0,,0.001497,0.1044,0.326
+stepA5,fidlr_k128_r10_T3_rej1.5,12,0.5,34852,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 sample_temp=3.0 reject_above=1.5 stop_at=0.0,600,5,5,5,5,150,8.662e-09,2.402e-08,8.079e-07
+stepA5,fidlr_k128_r10_T3_rej10,12,0.5,34852,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 sample_temp=3.0 reject_above=10.0 stop_at=0.0,600,5,4,4,4,165,4.305e-09,1.38e-08,0.1027
+stepB,B_N16_J0.2_T1,16,0.2,34980,fidreg,K=32,600,2,0,0,0,,0.106,0.1377,0.1695
+stepB,B_N16_J0.2_T3,16,0.2,34980,fidreg,K=32 sample_temp=3.0,600,2,1,1,0,320,0.0002446,0.008575,0.01691
+stepB,B_N16_J0.5_T1,16,0.5,34980,fidreg,K=32,600,2,1,1,0,220,0.0002545,0.04254,0.08482
+stepB,B_N16_J0.5_T3,16,0.5,34980,fidreg,K=32 sample_temp=3.0,600,2,1,1,1,260,6.804e-05,0.02142,0.04276
+stepB,B_N20_J0.2_T1,20,0.2,35108,fidreg,K=32,600,2,1,1,0,340,0.0003893,0.2211,0.4419
+stepB,B_N20_J0.2_T3,20,0.2,35108,fidreg,K=32 sample_temp=3.0,600,2,1,0,0,,0.001379,0.05445,0.1075
+stepB,B_N20_J0.5_T1,20,0.5,35108,fidreg,K=32,600,2,1,1,0,390,0.0002241,0.0662,0.1322
+stepB,B_N20_J0.5_T2,20,0.5,35108,fidreg,K=32 sample_temp=2.0,600,2,0,0,0,,0.04235,0.04343,0.04452
+stepB,B_N20_J0.5_T3,20,0.5,35108,fidreg,K=32 sample_temp=3.0,600,2,1,1,1,320,3.811e-05,0.02831,0.05658
+stepC,C_N16_J0.5_blur0.5,16,0.5,34980,fidreg,K=32 blur_q=0.5,600,2,2,2,0,365,0.0002576,0.0003953,0.0005329
+stepC,C_N20_J0.5_blur0.5,20,0.5,35108,fidreg,K=32 blur_q=0.5,600,2,1,1,0,580,0.0005676,0.01933,0.03809
+stepC,C_fidreg_K32_blur0.2,12,0.5,34852,fidreg,K=32 blur_q=0.2,600,2,2,2,0,150,0.0001378,0.0002283,0.0003188
+stepC,fidlr_k128_r10_blur0.5,12,0.5,34852,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 blur_q=0.5 reject_above=10.0 stop_at=0.0,600,5,5,5,5,150,1.853e-07,6.047e-07,1.211e-06
+stepC,fidreg_K32_blur0.5,12,0.5,34852,fidreg,K=32 blur_q=0.5,600,5,5,5,0,170,0.0001191,0.0002787,0.000379
+stepD,D_J0.0_marshall,12,0,34852,fidreg,K=32 sample_temp=3.0 marshall=True,600,3,3,3,3,30,3.833e-06,4.432e-06,6.171e-06
+stepD,D_J0.0_plain,12,0,34852,fidreg,K=32 sample_temp=3.0,600,3,3,3,3,140,1.457e-05,3.607e-05,0.0001752
+stepD,D_J0.2_marshall,12,0.2,34852,fidreg,K=32 sample_temp=3.0 marshall=True,600,3,3,3,3,30,7.071e-06,7.135e-06,8.311e-06
+stepD,D_J0.2_plain,12,0.2,34852,fidreg,K=32 sample_temp=3.0,600,3,3,3,3,230,4.35e-05,7.363e-05,0.0001106
+stepD16a,D_N16_j0.7_d32L4_lrdecay_ns8192,16,0.7,34980,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 decay_from=300 lr_final=3e-05 n_samples_final=8192 stop_at=1e-06,1000,2,2,0,0,,0.00807,0.008137,0.008203
+stepD16a,D_N16_j0.7_d64L6_const,16,0.7,202436,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 stop_at=1e-06,1000,3,3,0,0,,0.006273,0.009939,0.01052
+stepD16a,D_N16_j0.7_d64L6_lrdecay,16,0.7,202436,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 decay_from=300 lr_final=3e-05 stop_at=1e-06,1000,3,3,0,0,,0.004863,0.00594,0.008851
+stepD16b,D_N16_j0.7_d64L6_lrdecay_ns8192,16,0.7,202436,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 decay_from=300 lr_final=3e-05 n_samples_final=8192 stop_at=1e-06,1000,3,3,0,0,,0.003558,0.003645,0.004261
+stepE,E_N16_J0.2_marshall_blur,16,0.2,34980,fidreg,K=32 marshall=True blur_q=0.5,600,2,2,2,2,50,5.586e-05,0.0001363,0.0002167
+stepE,E_N16_J0.2_marshall_born,16,0.2,34980,fidreg,K=32 marshall=True,600,2,2,2,0,60,0.0001138,0.0001377,0.0001616
+stepE,E_N16_J0.5_marshall_blur,16,0.5,34980,fidreg,K=32 marshall=True blur_q=0.5,600,2,2,2,2,95,3.495e-05,3.687e-05,3.878e-05
+stepE,E_N16_J0.5_marshall_born,16,0.5,34980,fidreg,K=32 marshall=True,600,2,2,2,0,255,0.0003925,0.0004761,0.0005598
+stepE,E_N20_J0.2_marshall_blur,20,0.2,35108,fidreg,K=32 marshall=True blur_q=0.5,600,2,2,2,0,85,0.0001155,0.0001218,0.0001282
+stepE,E_N20_J0.2_marshall_born,20,0.2,35108,fidreg,K=32 marshall=True,600,2,2,2,0,100,0.0001708,0.0003536,0.0005364
+stepE,E_N20_J0.5_marshall_blur,20,0.5,35108,fidreg,K=32 marshall=True blur_q=0.5,600,2,2,2,1,165,6.931e-05,0.0001088,0.0001482
+stepE,E_N20_J0.5_marshall_born,20,0.5,35108,fidreg,K=32 marshall=True,600,2,2,2,0,320,0.0003346,0.0003826,0.0004307
+stepF,F_N16_J0.2_marshall_fidlr,16,0.2,34980,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=10.0 stop_at=0.0,600,2,2,2,2,40,9.26e-06,9.475e-06,9.69e-06
+stepF,F_N16_J0.5_marshall_adam,16,0.5,34980,adam,lr=0.001 marshall=True blur_q=0.5 stop_at=0.0,3000,2,2,2,2,310,5.737e-05,5.765e-05,5.793e-05
+stepF,F_N16_J0.5_marshall_fidlr,16,0.5,34980,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=10.0 stop_at=0.0,600,2,2,2,2,60,1.13e-05,1.79e-05,2.45e-05
+stepF,F_N16_J0.5_plain_fidlr,16,0.5,34980,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 blur_q=0.5 reject_above=10.0 stop_at=0.0,600,2,2,2,2,290,1.818e-05,9.261e-05,0.000167
+stepF,F_N20_J0.2_marshall_fidlr,20,0.2,35108,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=10.0 stop_at=0.0,600,2,2,2,2,50,2.455e-05,2.511e-05,2.568e-05
+stepF,F_N20_J0.5_marshall_adam,20,0.5,35108,adam,lr=0.001 marshall=True blur_q=0.5 stop_at=0.0,3000,2,2,2,2,360,4.368e-05,6.139e-05,7.909e-05
+stepF,F_N20_J0.5_marshall_fidlr,20,0.5,35108,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=10.0 stop_at=0.0,600,2,2,2,2,90,4.264e-08,1.175e-07,1.924e-07
+stepF,F_N20_J0.5_plain_fidlr,20,0.5,35108,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 blur_q=0.5 reject_above=10.0 stop_at=0.0,600,2,1,1,1,360,2.365e-05,0.02575,0.05147
+stepG,G_N16_marshall_fb,16,0.5,34980,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=10.0 on_reject=fallback stop_at=0.0,600,2,2,2,2,60,6.542e-06,7.209e-06,7.875e-06
+stepG,G_N16_marshall_fb32,16,0.5,34980,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=10.0 on_reject=fallback fallback_K=32 fallback_lr=0.0003 stop_at=0.0,600,2,2,2,2,60,4.159e-06,4.293e-06,4.427e-06
+stepG,G_N16_marshall_keep,16,0.5,34980,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=10.0 on_reject=keep stop_at=0.0,600,2,2,2,2,60,3.241e-06,4.979e-06,6.717e-06
+stepG,G_N16_plain_fb,16,0.5,34980,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 blur_q=0.5 reject_above=10.0 on_reject=fallback stop_at=0.0,600,2,2,2,2,370,4.87e-06,2.196e-05,3.906e-05
+stepG,G_N16_plain_keep,16,0.5,34980,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 blur_q=0.5 reject_above=10.0 on_reject=keep stop_at=0.0,600,2,2,2,2,445,1.404e-05,1.45e-05,1.495e-05
+stepG,G_N20_marshall_fb,20,0.5,35108,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=10.0 on_reject=fallback stop_at=0.0,600,2,2,2,2,90,1.055e-06,7.841e-05,0.0001558
+stepG,G_N20_marshall_fb32,20,0.5,35108,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=10.0 on_reject=fallback fallback_K=32 fallback_lr=0.0003 stop_at=0.0,600,2,2,2,2,90,4.676e-07,6.326e-07,7.977e-07
+stepG,G_N20_marshall_keep,20,0.5,35108,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=10.0 on_reject=keep stop_at=0.0,600,2,2,2,2,90,8.908e-08,1.093e-05,2.176e-05
+stepH,H_N16_fidlr_bt,16,0.5,34980,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=1.0 on_reject=keep backtrack=6 lr_grow=1.05 stop_at=0.0,600,2,2,2,2,60,3.237e-06,4.415e-06,5.593e-06
+stepH,H_N16_fidlr_btmono,16,0.5,34980,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=1.0 on_reject=keep backtrack=6 stop_at=0.0,600,2,2,2,2,60,6.5e-06,1.474e-05,2.297e-05
+stepH,H_N16_fidlr_scale,16,0.5,34980,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=10.0 on_reject=keep lr_scale_infid=True stop_at=0.0,600,2,2,2,2,70,1.171e-05,1.373e-05,1.576e-05
+stepH,H_N16_fidreg_bt,16,0.5,34980,fidreg,K=32 marshall=True blur_q=0.5 reject_above=1.0 on_reject=keep backtrack=6 lr_grow=1.05 stop_at=0.0,600,2,2,2,2,100,5.241e-05,6.051e-05,6.861e-05
+stepH,H_N20_fidlr_bt,20,0.5,35108,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=1.0 on_reject=keep backtrack=6 lr_grow=1.05 stop_at=0.0,600,2,2,2,2,95,1.818e-05,4.656e-05,7.494e-05
+stepH,H_N20_fidlr_btmono,20,0.5,35108,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=1.0 on_reject=keep backtrack=6 stop_at=0.0,600,2,2,2,2,105,0.0001037,0.000109,0.0001144
+stepH,H_N20_fidlr_scale,20,0.5,35108,fidlr,lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=10.0 on_reject=keep lr_scale_infid=True stop_at=0.0,600,2,2,2,2,110,1.162e-05,5.382e-05,9.601e-05
+stepH,H_N20_fidreg_bt,20,0.5,35108,fidreg,K=32 marshall=True blur_q=0.5 reject_above=1.0 on_reject=keep backtrack=6 lr_grow=1.05 stop_at=0.0,600,2,2,2,0,200,0.0001133,0.0001688,0.0002243
+stepI,I_N16_k16_r1,16,0.5,34980,fidlr,lr=0.001 lowrank_k=16 marshall=True blur_q=0.5 reject_above=10.0 on_reject=keep stop_at=0.0,600,2,2,2,2,75,3.907e-05,5.995e-05,8.083e-05
+stepI,I_N16_k32_r1,16,0.5,34980,fidlr,lr=0.001 lowrank_k=32 marshall=True blur_q=0.5 reject_above=10.0 on_reject=keep stop_at=0.0,600,2,2,2,2,60,3.984e-06,1.048e-05,1.697e-05
+stepI,I_N16_k64_r1,16,0.5,34980,fidlr,lr=0.001 marshall=True blur_q=0.5 reject_above=10.0 on_reject=keep stop_at=0.0,400,2,2,2,2,55,0.0001195,0.0002424,0.0003652
+stepI,I_N16_k128_r1,16,0.5,34980,fidlr,lr=0.001 lowrank_k=128 marshall=True blur_q=0.5 reject_above=10.0 on_reject=keep stop_at=0.0,300,2,2,2,2,50,0.0001955,0.0006872,0.001179
+stepI,I_N20_k16_r1,20,0.5,35108,fidlr,lr=0.001 lowrank_k=16 marshall=True blur_q=0.5 reject_above=10.0 on_reject=keep stop_at=0.0,600,2,2,2,2,115,8.762e-06,5.84e-05,0.000108
+stepI,I_N20_k32_r1,20,0.5,35108,fidlr,lr=0.001 lowrank_k=32 marshall=True blur_q=0.5 reject_above=10.0 on_reject=keep stop_at=0.0,600,2,2,2,2,105,1.789e-06,9.27e-06,1.675e-05
+stepI,I_N20_k64_r1,20,0.5,35108,fidlr,lr=0.001 marshall=True blur_q=0.5 reject_above=10.0 on_reject=keep stop_at=0.0,400,2,2,2,2,90,4.118e-05,0.0001013,0.0001614
+stepJ,J_N16_fidlr_M4096,16,0.5,34980,fidlr,n_samples=4096 lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=10.0 on_reject=keep stop_at=0.0,400,2,2,2,2,60,8.916e-06,1.195e-05,1.498e-05
+stepJ,J_N16_fidreg_M4096,16,0.5,34980,fidreg,n_samples=4096 K=32 marshall=True blur_q=0.5 stop_at=0.0,400,2,2,2,2,80,1.745e-05,5.866e-05,9.986e-05
+stepJ,J_N20_fidlr_M4096,20,0.5,35108,fidlr,n_samples=4096 lr=0.001 lowrank_k=128 refresh_every=10 marshall=True blur_q=0.5 reject_above=10.0 on_reject=keep stop_at=0.0,400,2,2,2,2,75,9.115e-07,2.73e-05,5.369e-05
+stepJ,J_N20_fidreg_M4096,20,0.5,35108,fidreg,n_samples=4096 K=32 marshall=True blur_q=0.5 stop_at=0.0,400,2,2,2,2,115,9.344e-05,0.0001063,0.0001191
+stepJ16,J_N16_j0.0_budget,16,0,34980,fidreg,K=32 amp_ratio_auto=budget stop_at=0.001,600,4,4,3,0,260,0.000921,0.0009265,0.00423
+stepJ16,J_N16_j0.0_r0.1a100,16,0,34980,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 stop_at=0.001,600,4,3,2,0,180,0.0009008,0.001697,0.01747
+stepJ16,J_N16_j0.0_r1,16,0,34980,fidreg,K=32 stop_at=0.001,600,4,1,1,0,210,0.0009016,0.4683,0.7337
+stepJ16,J_N16_j0.3_budget,16,0.3,34980,fidreg,K=32 amp_ratio_auto=budget stop_at=0.001,600,4,2,0,0,,0.0009827,0.006772,0.02338
+stepJ16,J_N16_j0.3_r0.1a100,16,0.3,34980,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 stop_at=0.001,600,4,4,4,0,480,0.0009388,0.0009568,0.0009909
+stepJ16,J_N16_j0.3_r1,16,0.3,34980,fidreg,K=32 stop_at=0.001,600,4,0,0,0,,0.0297,0.06678,0.2574
+stepJ16,J_N16_j0.7_budget,16,0.7,34980,fidreg,K=32 amp_ratio_auto=budget stop_at=0.001,600,4,1,0,0,,0.008166,0.01289,0.01806
+stepJ16,J_N16_j0.7_r0.1a100,16,0.7,34980,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 stop_at=0.001,600,4,1,0,0,,0.009873,0.01199,0.01281
+stepJ16,J_N16_j0.7_r1,16,0.7,34980,fidreg,K=32 stop_at=0.001,600,4,0,0,0,,0.08368,0.2759,0.6264
+stepK_N16,K_N16_r0.1,16,0.5,34980,fidreg,K=32 amp_ratio=0.1 stop_at=0.001,600,8,5,0,0,,0.004649,0.007811,0.01385
+stepK_N16,K_N16_r0.1a100,16,0.5,34980,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 stop_at=0.001,600,8,8,8,0,195,0.0006399,0.0007857,0.01192
+stepK_N16,K_N16_r0.33,16,0.5,34980,fidreg,K=32 amp_ratio=0.333 stop_at=0.001,600,8,8,7,0,330,0.000855,0.000986,0.04199
+stepK_N16,K_N16_r1,16,0.5,34980,fidreg,K=32 stop_at=0.001,600,8,1,1,0,360,0.0006243,0.08939,0.8418
+stepK_N16,K_N16_r3,16,0.5,34980,fidreg,K=32 amp_ratio=3.0 stop_at=0.001,600,8,0,0,0,,0.4601,0.6722,1.344
+stepK_N16,K_N16_uinit,16,0.5,34980,fidreg,K=32 amp_init_scale=0.0 stop_at=0.001,600,8,5,5,0,220,0.00064,0.001466,0.07357
+stepK_N20,K_N20_r0.1,20,0.5,35108,fidreg,K=32 amp_ratio=0.1 stop_at=0.001,600,8,5,0,0,,0.003193,0.007029,0.01591
+stepK_N20,K_N20_r0.1a100,20,0.5,35108,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 stop_at=0.001,600,8,8,8,0,210,0.0006299,0.0007942,0.009297
+stepK_N20,K_N20_r0.33,20,0.5,35108,fidreg,K=32 amp_ratio=0.333 stop_at=0.001,600,8,8,7,0,460,0.0008559,0.00089,0.007061
+stepK_N20,K_N20_r1,20,0.5,35108,fidreg,K=32 stop_at=0.001,600,8,1,1,0,300,0.0007551,0.1238,0.5972
+stepK_N20,K_N20_r3,20,0.5,35108,fidreg,K=32 amp_ratio=3.0 stop_at=0.001,600,8,0,0,0,,0.6627,0.7736,1.551
+stepK_N20,K_N20_uinit,20,0.5,35108,fidreg,K=32 amp_init_scale=0.0 stop_at=0.001,600,8,4,4,0,270,0.0006513,0.02714,0.1246
+stepL,L_N16_flipsym,16,0.5,34980,fidreg,K=32 flip_sym=True stop_at=0.001,600,8,4,2,0,235,0.000826,0.1173,1.008
+stepL,L_N20_flipsym,20,0.5,35108,fidreg,K=32 flip_sym=True stop_at=0.001,600,8,0,0,0,,0.05543,0.2619,0.6714
+stepM,M_N16_bothslow,16,0.5,34980,fidreg,eps_tr=0.0001 dtau_max=0.004 K=32 stop_at=0.001,600,8,0,0,0,,0.359,0.4747,0.589
+stepM16,U_N16_muon,16,0.5,34980,fidreg,K=32 inner_opt=muon stop_at=0.001,600,8,3,3,0,400,0.0008859,0.06067,0.1591
+stepM16,U_N16_muon_r0.1a100,16,0.5,34980,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 inner_opt=muon stop_at=0.001,600,8,8,8,0,320,0.0008799,0.0009475,0.001328
+stepM16,U_N16_muonsplit,16,0.5,34980,fidreg,K=32 inner_opt=muonsplit stop_at=0.001,600,8,3,3,0,270,0.000751,0.05138,0.08288
+stepN,N_N16_blur,16,0.5,34980,fidreg,K=32 blur_q=0.5 stop_at=0.001,600,8,7,7,0,260,0.0003831,0.0007295,0.04999
+stepN,N_N20_blur,20,0.5,35108,fidreg,K=32 blur_q=0.5 stop_at=0.001,600,8,5,5,0,460,0.0004721,0.0009637,0.06602
+stepQ16,Q_N16_real_r0.1a100,16,0.5,34980,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 real_sign=True stop_at=0.001,600,8,2,1,0,540,0.004531,0.08894,0.7614
+stepQ16,Q_N16_real_r0.33,16,0.5,34980,fidreg,K=32 amp_ratio=0.33 real_sign=True stop_at=0.001,600,8,0,0,0,,0.1884,0.3283,0.5159
+stepR,R_N16_real,16,0.5,34980,fidreg,K=32 real_sign=True stop_at=0.001,600,8,1,1,0,560,0.000808,0.352,1.694
+stepR,R_N20_real,20,0.5,35108,fidreg,K=32 real_sign=True stop_at=0.001,600,8,0,0,0,,0.1074,0.9216,1.741
+stepS16,S_N16_sr,16,0.5,34980,sr,stop_at=0.001,600,8,0,0,0,,0.1254,0.5303,0.8338
+stepS16,S_N16_srhalf,16,0.5,34980,srhalf,stop_at=0.001,600,8,1,1,0,520,0.001028,0.1759,0.792
+stepT16a,T_N16_j0.7_d32L4_tm,16,0.7,34980,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 trans_sym=-1 stop_at=1e-06,600,4,4,0,0,,0.007394,0.00854,0.009843
+stepT16a,T_N16_j0.7_d32L4_tmfull,16,0.7,34980,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 trans_sym=-1 trans_n=16 stop_at=1e-06,600,2,2,2,0,460,0.0004913,0.000762,0.001033
+stepT16a,T_N16_j0.7_d32L4_tp,16,0.7,34980,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 trans_sym=1 stop_at=1e-06,600,2,1,0,0,,0.009359,0.0119,0.01444
+stepT16b,T_N16_j0.7_d64L6_tm,16,0.7,202436,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 trans_sym=-1 stop_at=1e-06,1000,3,3,0,0,,0.001764,0.002709,0.00297
+stepT16b,T_N16_j0.7_d64L6_tm_lrdecay,16,0.7,202436,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 trans_sym=-1 decay_from=300 lr_final=3e-05 stop_at=1e-06,1000,3,2,0,0,,0.001719,0.002005,0.01017
+stepT16c,T_N16_j0.7_d32L4_tm4,16,0.7,34980,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 trans_sym=-1 trans_n=4 stop_at=1e-06,600,4,4,0,0,,0.002622,0.002925,0.003049
+stepT16c,T_N16_j0.7_d32L4_tm8,16,0.7,34980,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 trans_sym=-1 trans_n=8 stop_at=1e-06,600,4,4,1,0,300,0.0005013,0.001176,0.008939
+stepT16c,T_N16_j0.7_d32L4_tmfull_r1,16,0.7,34980,fidreg,K=32 trans_sym=-1 trans_n=16 stop_at=1e-06,600,2,1,0,0,,0.002908,0.02903,0.05516
+stepV16,V_N16_j0.7_warm_d64L6_lr3e-5,16,0.7,202436,fidreg,K=32 lr=3e-05 init_from=results/sfit_F_N16_j0.7_d64L6_s0.npy stop_at=1e-06,300,2,2,2,0,0,0.0008156,0.000835,0.0008545
+stepV16,V_N16_j0.7_warm_d64L6_lrscale,16,0.7,202436,fidreg,K=32 lr_scale_infid=True init_from=results/sfit_F_N16_j0.7_d64L6_s0.npy stop_at=1e-06,300,2,2,2,0,0,0.001914,0.002109,0.002304
+stepV16,V_N16_j0.7_warm_d64L6_ns8192,16,0.7,202436,fidreg,n_samples=8192 K=32 init_from=results/sfit_F_N16_j0.7_d64L6_s0.npy stop_at=1e-06,300,2,2,2,0,0,0.001115,0.001215,0.001314
+stepV16,V_N16_j0.7_warm_d64L6_ns8192_lrscale,16,0.7,202436,fidreg,n_samples=8192 K=32 lr_scale_infid=True init_from=results/sfit_F_N16_j0.7_d64L6_s0.npy stop_at=1e-06,300,2,2,2,0,0,0.0006891,0.0007673,0.0008454
+stepW16,W_N16_j0.7_scratch_d64L6_r0.1a100,16,0.7,202436,fidreg,K=32 amp_ratio=0.1 amp_ratio_anneal=100 stop_at=0.001,600,2,2,0,0,,0.006349,0.00709,0.007832
+stepW16,W_N16_j0.7_warm_d32L4,16,0.7,34980,fidreg,K=32 init_from=results/sfit_F_N16_j0.7_d32L4_s0.npy stop_at=1e-06,300,2,2,0,0,,0.01004,0.01249,0.01493
+stepW16,W_N16_j0.7_warm_d64L6,16,0.7,202436,fidreg,K=32 init_from=results/sfit_F_N16_j0.7_d64L6_s0.npy stop_at=1e-06,300,2,2,2,0,0,0.006255,0.006283,0.00631

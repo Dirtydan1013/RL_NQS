@@ -1,0 +1,48 @@
+n_params 202436 dim 12870 ground-space dim 1 e0 -25.492482
+E1116 21:34:19.640056 1180197 cuda_executor.cc:1439] [0] Failed to allocate device memory of 16.00GiB (17179869184 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:242
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:510
+
+infid 1.260e-01 rel_err 5.540e-02 amp_infid 7.348e-02 sign_wrong_w 2.546e-02 step 500 loss 1.349e-01 time 3.043e+02
+infid 9.194e-02 rel_err 3.422e-02 amp_infid 3.970e-02 sign_wrong_w 6.596e-03 step 1000 loss 7.957e-02 time 4.677e+02
+infid 3.570e-02 rel_err 1.842e-02 amp_infid 2.336e-02 sign_wrong_w 3.295e-03 step 1500 loss 3.615e-02 time 6.309e+02
+infid 2.811e-02 rel_err 1.400e-02 amp_infid 1.840e-02 sign_wrong_w 2.672e-03 step 2000 loss 2.647e-02 time 7.942e+02
+infid 1.631e-02 rel_err 9.235e-03 amp_infid 1.063e-02 sign_wrong_w 1.891e-03 step 2500 loss 1.617e-02 time 9.576e+02
+infid 1.220e-02 rel_err 7.175e-03 amp_infid 7.970e-03 sign_wrong_w 1.410e-03 step 3000 loss 1.186e-02 time 1.121e+03
+infid 1.346e-02 rel_err 6.765e-03 amp_infid 6.840e-03 sign_wrong_w 1.067e-03 step 3500 loss 1.321e-02 time 1.284e+03
+infid 1.230e-02 rel_err 5.851e-03 amp_infid 5.412e-03 sign_wrong_w 9.965e-04 step 4000 loss 1.167e-02 time 1.447e+03
+infid 7.200e-03 rel_err 4.449e-03 amp_infid 4.421e-03 sign_wrong_w 9.546e-04 step 4500 loss 7.267e-03 time 1.610e+03
+infid 1.145e-02 rel_err 4.982e-03 amp_infid 6.569e-03 sign_wrong_w 8.774e-04 step 5000 loss 1.110e-02 time 1.774e+03
+infid 1.501e-02 rel_err 5.392e-03 amp_infid 7.308e-03 sign_wrong_w 7.049e-04 step 5500 loss 1.310e-02 time 1.937e+03
+infid 3.840e-03 rel_err 2.549e-03 amp_infid 2.420e-03 sign_wrong_w 6.384e-04 step 6000 loss 3.894e-03 time 2.100e+03
+infid 3.255e-03 rel_err 2.221e-03 amp_infid 2.013e-03 sign_wrong_w 6.228e-04 step 6500 loss 3.262e-03 time 2.264e+03
+infid 2.796e-03 rel_err 1.955e-03 amp_infid 1.766e-03 sign_wrong_w 6.083e-04 step 7000 loss 2.803e-03 time 2.427e+03
+infid 3.463e-03 rel_err 1.974e-03 amp_infid 1.885e-03 sign_wrong_w 5.751e-04 step 7500 loss 3.586e-03 time 2.590e+03
+infid 4.782e-03 rel_err 2.217e-03 amp_infid 1.972e-03 sign_wrong_w 5.504e-04 step 8000 loss 5.121e-03 time 2.753e+03
+infid 2.067e-03 rel_err 1.456e-03 amp_infid 1.325e-03 sign_wrong_w 5.322e-04 step 8500 loss 2.079e-03 time 2.917e+03
+infid 2.748e-03 rel_err 1.650e-03 amp_infid 1.538e-03 sign_wrong_w 5.207e-04 step 9000 loss 2.846e-03 time 3.080e+03
+infid 1.904e-03 rel_err 1.308e-03 amp_infid 1.210e-03 sign_wrong_w 5.071e-04 step 9500 loss 1.904e-03 time 3.213e+03
+infid 2.784e-03 rel_err 1.520e-03 amp_infid 1.518e-03 sign_wrong_w 4.804e-04 step 10000 loss 2.569e-03 time 3.287e+03
+infid 1.831e-03 rel_err 1.203e-03 amp_infid 1.240e-03 sign_wrong_w 4.627e-04 step 10500 loss 1.823e-03 time 3.371e+03
+infid 1.746e-03 rel_err 1.172e-03 amp_infid 1.189e-03 sign_wrong_w 4.576e-04 step 11000 loss 1.795e-03 time 3.528e+03
+infid 2.668e-03 rel_err 1.563e-03 amp_infid 1.617e-03 sign_wrong_w 4.518e-04 step 11500 loss 2.388e-03 time 3.681e+03
+infid 1.973e-03 rel_err 1.185e-03 amp_infid 1.220e-03 sign_wrong_w 4.298e-04 step 12000 loss 2.071e-03 time 3.844e+03
+infid 1.532e-03 rel_err 1.055e-03 amp_infid 1.028e-03 sign_wrong_w 4.305e-04 step 12500 loss 1.530e-03 time 4.008e+03
+infid 1.401e-03 rel_err 9.684e-04 amp_infid 9.443e-04 sign_wrong_w 4.258e-04 step 13000 loss 1.401e-03 time 4.171e+03
+infid 1.192e-03 rel_err 8.654e-04 amp_infid 8.350e-04 sign_wrong_w 4.069e-04 step 13500 loss 1.186e-03 time 4.334e+03
+infid 1.175e-03 rel_err 8.297e-04 amp_infid 8.380e-04 sign_wrong_w 3.940e-04 step 14000 loss 1.175e-03 time 4.498e+03
+infid 1.086e-03 rel_err 8.001e-04 amp_infid 7.955e-04 sign_wrong_w 3.922e-04 step 14500 loss 1.083e-03 time 4.661e+03
+infid 1.038e-03 rel_err 7.687e-04 amp_infid 7.769e-04 sign_wrong_w 3.910e-04 step 15000 loss 1.040e-03 time 4.824e+03
+infid 9.858e-04 rel_err 7.398e-04 amp_infid 7.428e-04 sign_wrong_w 3.898e-04 step 15500 loss 9.865e-04 time 4.987e+03
+infid 9.514e-04 rel_err 7.170e-04 amp_infid 7.210e-04 sign_wrong_w 3.883e-04 step 16000 loss 9.533e-04 time 5.150e+03
+infid 9.227e-04 rel_err 6.988e-04 amp_infid 7.033e-04 sign_wrong_w 3.736e-04 step 16500 loss 9.218e-04 time 5.314e+03
+infid 8.939e-04 rel_err 6.801e-04 amp_infid 6.878e-04 sign_wrong_w 3.718e-04 step 17000 loss 8.943e-04 time 5.477e+03
+infid 8.733e-04 rel_err 6.657e-04 amp_infid 6.765e-04 sign_wrong_w 3.688e-04 step 17500 loss 8.737e-04 time 5.641e+03
+infid 8.564e-04 rel_err 6.537e-04 amp_infid 6.665e-04 sign_wrong_w 3.684e-04 step 18000 loss 8.568e-04 time 5.804e+03
+infid 8.416e-04 rel_err 6.431e-04 amp_infid 6.574e-04 sign_wrong_w 3.682e-04 step 18500 loss 8.419e-04 time 5.967e+03
+infid 8.288e-04 rel_err 6.341e-04 amp_infid 6.494e-04 sign_wrong_w 3.660e-04 step 19000 loss 8.292e-04 time 6.130e+03
+infid 8.174e-04 rel_err 6.260e-04 amp_infid 6.420e-04 sign_wrong_w 3.463e-04 step 19500 loss 8.178e-04 time 6.294e+03
+infid 8.036e-04 rel_err 6.159e-04 amp_infid 6.317e-04 sign_wrong_w 3.363e-04 step 20000 loss 8.039e-04 time 6.417e+03
+final {'infid': 0.0008035615032270238, 'rel_err': 0.0006158922100872306, 'amp_infid': 0.0006317180230558384, 'sign_wrong_w': 0.0003362919987395051, 'step': 20000, 'loss': 0.0008039186194525253, 'time': 6417.40024638176}

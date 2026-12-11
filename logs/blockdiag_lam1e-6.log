@@ -1,0 +1,32 @@
+W1113 15:25:34.389520  998963 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+    0 rel_err 1.737e+00 var 1.881e+01 dtau 0.0232 infid_step 9.54e-03 eta 0.920 t 19s
+   20 rel_err 8.402e-01 var 5.006e+01 dtau 0.0142 infid_step 5.97e-03 eta 0.417 t 109s
+   40 rel_err 1.151e+00 var 6.222e+01 dtau 0.0127 infid_step 1.42e-02 eta 0.798 t 205s
+   60 rel_err 6.667e-01 var 4.645e+01 dtau 0.0147 infid_step 5.76e-08 eta 0.051 t 301s
+   80 rel_err 6.724e-01 var 4.252e+01 dtau 0.0154 infid_step 9.83e-03 eta 0.517 t 401s
+  100 rel_err 5.997e-01 var 3.154e+01 dtau 0.0179 infid_step 9.01e-03 eta 0.121 t 486s
+  120 rel_err 5.853e-01 var 3.056e+01 dtau 0.0182 infid_step 9.97e-01 eta 0.100 t 581s
+  140 rel_err 8.023e-01 var 3.853e+01 dtau 0.0162 infid_step 1.15e-02 eta 0.615 t 671s
+  160 rel_err 5.571e-01 var 2.767e+01 dtau 0.0191 infid_step 1.00e-02 eta 0.356 t 770s
+  180 rel_err 5.505e-01 var 2.581e+01 dtau 0.0198 infid_step 9.86e-03 eta 0.217 t 866s
+  200 rel_err 5.508e-01 var 2.574e+01 dtau 0.0198 infid_step 9.92e-03 eta 0.271 t 962s
+  220 rel_err 5.507e-01 var 2.567e+01 dtau 0.0198 infid_step 9.88e-03 eta 0.302 t 1051s
+  240 rel_err 5.507e-01 var 2.565e+01 dtau 0.0198 infid_step 9.84e-03 eta 0.322 t 1144s
+  260 rel_err 5.508e-01 var 2.564e+01 dtau 0.0198 infid_step 9.84e-03 eta 0.327 t 1239s
+  280 rel_err 5.508e-01 var 2.563e+01 dtau 0.0199 infid_step 9.84e-03 eta 0.329 t 1327s
+  300 rel_err 5.509e-01 var 2.563e+01 dtau 0.0199 infid_step 9.84e-03 eta 0.371 t 1427s
+  320 rel_err 5.509e-01 var 2.563e+01 dtau 0.0199 infid_step 9.84e-03 eta 0.368 t 1525s
+  340 rel_err 5.509e-01 var 2.563e+01 dtau 0.0199 infid_step 9.85e-03 eta 0.360 t 1624s
+  360 rel_err 5.509e-01 var 2.563e+01 dtau 0.0199 infid_step 9.85e-03 eta 0.373 t 1729s
+  380 rel_err 5.509e-01 var 2.563e+01 dtau 0.0199 infid_step 9.85e-03 eta 0.373 t 1836s
+  400 rel_err 5.509e-01 var 2.563e+01 dtau 0.0199 infid_step 9.84e-03 eta 0.376 t 1935s
+  420 rel_err 5.509e-01 var 2.563e+01 dtau 0.0199 infid_step 9.84e-03 eta 0.379 t 2026s
+  440 rel_err 5.509e-01 var 2.563e+01 dtau 0.0199 infid_step 9.84e-03 eta 0.384 t 2115s
+  460 rel_err 5.509e-01 var 2.563e+01 dtau 0.0199 infid_step 9.84e-03 eta 0.391 t 2188s
+  480 rel_err 5.509e-01 var 2.563e+01 dtau 0.0199 infid_step 9.85e-03 eta 0.399 t 2265s
+  500 rel_err 5.509e-01 var 2.563e+01 dtau 0.0199 infid_step 9.85e-03 eta 0.406 t 2346s
+  520 rel_err 5.509e-01 var 2.563e+01 dtau 0.0199 infid_step 9.85e-03 eta 0.410 t 2427s
+  540 rel_err 5.509e-01 var 2.563e+01 dtau 0.0199 infid_step 9.85e-03 eta 0.414 t 2505s
+  560 rel_err 5.509e-01 var 2.563e+01 dtau 0.0199 infid_step 9.85e-03 eta 0.417 t 2576s
+  580 rel_err 5.509e-01 var 2.563e+01 dtau 0.0199 infid_step 9.85e-03 eta 0.419 t 2652s
+final rel_err 0.5491720719939511 outer steps 600 grad evals 0

@@ -1,0 +1,42 @@
+n_params 34980 dim 12870 ground-space dim 2 e0 -24.000000
+infid 9.922e-01 rel_err 6.756e-01 amp_infid 9.922e-01 sign_wrong_w 5.001e-01 step 500 loss 4.858e+00 time 1.283e+02
+infid 9.922e-01 rel_err 6.713e-01 amp_infid 9.922e-01 sign_wrong_w 5.351e-01 step 1000 loss 4.854e+00 time 1.944e+02
+infid 9.922e-01 rel_err 6.678e-01 amp_infid 9.922e-01 sign_wrong_w 4.492e-01 step 1500 loss 4.853e+00 time 2.725e+02
+infid 3.075e-02 rel_err 1.274e-02 amp_infid 2.338e-02 step 2000 loss 3.183e-02 time 3.392e+02
+infid 2.641e-03 rel_err 1.231e-03 amp_infid 2.179e-03 step 2500 loss 2.650e-03 time 4.113e+02
+infid 1.262e-03 rel_err 6.008e-04 amp_infid 1.044e-03 step 3000 loss 1.264e-03 time 4.890e+02
+infid 7.892e-04 rel_err 3.740e-04 amp_infid 6.581e-04 step 3500 loss 7.904e-04 time 5.666e+02
+infid 6.307e-04 rel_err 2.840e-04 amp_infid 5.336e-04 step 4000 loss 6.552e-04 time 6.442e+02
+infid 3.638e-04 rel_err 1.750e-04 amp_infid 3.056e-04 step 4500 loss 3.642e-04 time 7.219e+02
+infid 2.886e-04 rel_err 1.357e-04 amp_infid 2.479e-04 step 5000 loss 2.889e-04 time 7.994e+02
+infid 3.122e-04 rel_err 1.335e-04 amp_infid 2.688e-04 step 5500 loss 2.840e-04 time 8.772e+02
+infid 1.691e-04 rel_err 8.053e-05 amp_infid 1.454e-04 step 6000 loss 1.692e-04 time 9.549e+02
+infid 1.172e-03 rel_err 2.501e-04 amp_infid 6.513e-04 step 6500 loss 2.421e-03 time 1.033e+03
+infid 1.294e-04 rel_err 5.967e-05 amp_infid 1.152e-04 step 7000 loss 1.296e-04 time 1.110e+03
+infid 1.000e-04 rel_err 4.674e-05 amp_infid 8.829e-05 step 7500 loss 1.001e-04 time 1.188e+03
+infid 8.989e-05 rel_err 4.145e-05 amp_infid 8.049e-05 step 8000 loss 8.997e-05 time 1.266e+03
+infid 2.121e-04 rel_err 5.953e-05 amp_infid 1.501e-04 step 8500 loss 1.549e-04 time 1.343e+03
+infid 6.432e-05 rel_err 2.961e-05 amp_infid 5.786e-05 step 9000 loss 6.436e-05 time 1.421e+03
+infid 5.697e-05 rel_err 2.619e-05 amp_infid 5.153e-05 step 9500 loss 5.700e-05 time 1.499e+03
+infid 5.132e-05 rel_err 2.340e-05 amp_infid 4.665e-05 step 10000 loss 5.136e-05 time 1.576e+03
+infid 4.823e-04 rel_err 9.545e-05 amp_infid 4.347e-04 step 10500 loss 6.610e-04 time 1.654e+03
+infid 3.155e-04 rel_err 6.441e-05 amp_infid 2.153e-04 step 11000 loss 4.027e-04 time 1.731e+03
+infid 3.708e-05 rel_err 1.643e-05 amp_infid 3.374e-05 step 11500 loss 3.643e-05 time 1.809e+03
+infid 3.283e-05 rel_err 1.456e-05 amp_infid 2.935e-05 step 12000 loss 3.272e-05 time 1.887e+03
+infid 2.831e-05 rel_err 1.297e-05 amp_infid 2.593e-05 step 12500 loss 2.832e-05 time 1.964e+03
+infid 3.620e-05 rel_err 1.313e-05 amp_infid 2.870e-05 step 13000 loss 3.381e-05 time 2.042e+03
+infid 2.368e-05 rel_err 1.078e-05 amp_infid 2.106e-05 step 13500 loss 2.391e-05 time 2.120e+03
+infid 2.183e-05 rel_err 9.713e-06 amp_infid 1.993e-05 step 14000 loss 2.213e-05 time 2.198e+03
+infid 1.905e-05 rel_err 8.808e-06 amp_infid 1.739e-05 step 14500 loss 1.907e-05 time 2.276e+03
+infid 4.872e-05 rel_err 1.366e-05 amp_infid 2.967e-05 step 15000 loss 4.812e-05 time 2.353e+03
+infid 2.125e-05 rel_err 8.328e-06 amp_infid 1.940e-05 step 15500 loss 2.004e-05 time 2.431e+03
+infid 1.484e-05 rel_err 6.925e-06 amp_infid 1.352e-05 step 16000 loss 1.484e-05 time 2.509e+03
+infid 1.466e-05 rel_err 6.627e-06 amp_infid 1.309e-05 step 16500 loss 1.473e-05 time 2.586e+03
+infid 1.290e-05 rel_err 6.056e-06 amp_infid 1.174e-05 step 17000 loss 1.290e-05 time 2.664e+03
+infid 1.214e-05 rel_err 5.710e-06 amp_infid 1.105e-05 step 17500 loss 1.214e-05 time 2.742e+03
+infid 1.151e-05 rel_err 5.420e-06 amp_infid 1.047e-05 step 18000 loss 1.151e-05 time 2.819e+03
+infid 1.099e-05 rel_err 5.184e-06 amp_infid 9.995e-06 step 18500 loss 1.099e-05 time 2.897e+03
+infid 1.058e-05 rel_err 4.993e-06 amp_infid 9.618e-06 step 19000 loss 1.058e-05 time 2.974e+03
+infid 1.024e-05 rel_err 4.837e-06 amp_infid 9.310e-06 step 19500 loss 1.024e-05 time 3.052e+03
+infid 9.928e-06 rel_err 4.691e-06 amp_infid 9.025e-06 step 20000 loss 9.929e-06 time 3.130e+03
+final {'infid': 9.927893922956343e-06, 'rel_err': 4.691236730192116e-06, 'amp_infid': 9.024929934486892e-06, 'step': 20000, 'loss': 9.928595748879521e-06, 'time': 3129.7825989723206}

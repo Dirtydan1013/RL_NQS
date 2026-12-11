@@ -1,0 +1,12 @@
+W1113 13:14:48.907019  986277 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+
+== init: rel_err 1.74e+00  var 1.881e+01  rank 1729/1848  cond 9.9e+11
+   method         K=1     K=2     K=4     K=8     K=16    K=32    K=64    K=128   
+   gradient       0.423   0.423   0.423   0.423   0.423   0.423   0.423   0.423   
+   sr_lam1e-04    0.930   0.930   0.930   0.930   0.930   0.930   0.930   0.930   
+   sr_lam1e-06    0.975   0.975   0.975   0.975   0.975   0.975   0.975   0.975   
+   sr_lam1e-08    0.996   0.996   0.996   0.996   0.996   0.996   0.996   0.996   
+   cg             0.423   0.699   0.765   0.860   0.904   0.930   0.953   0.967   
+   fidreg_sgd     0.423   0.571   0.667   0.729   0.769   0.804   0.838   0.865   
+   fidreg_adam    0.446   0.715   0.725   0.794   0.852   0.894   0.917   0.932   
+   pwo_adam       0.447   0.575   0.715   0.744   0.745   0.754   0.743   0.754   

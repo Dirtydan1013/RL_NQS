@@ -1,0 +1,9 @@
+    0 rel_err 1.737e+00 var 1.881e+01 dtau 0.0232 infid_step 6.70e-01 eta 1.000 t 160s
+/home/tohenry20109/RL_NQS/src/rlnqs/exact.py:117: RuntimeWarning: overflow encountered in square
+  "var": float(np.sum(p * np.abs(adv) ** 2)),
+   20 rel_err 1.556e+00 var inf dtau 0.0000 infid_step 0.00e+00 eta 0.000 t 291s
+   40 rel_err 1.556e+00 var inf dtau 0.0000 infid_step 0.00e+00 eta 0.000 t 355s
+/home/tohenry20109/RL_NQS/src/rlnqs/exact.py:98: RuntimeWarning: invalid value encountered in divide
+  return psi / np.linalg.norm(psi)
+non-finite parameters, stopping
+final rel_err 1.5555555555555556 outer steps 43 grad evals 0

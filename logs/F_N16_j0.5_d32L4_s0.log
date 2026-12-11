@@ -1,0 +1,42 @@
+n_params 34980 dim 12870 ground-space dim 2 e0 -24.000000
+infid 7.612e-03 rel_err 3.699e-03 amp_infid 6.401e-03 step 500 loss 7.678e-03 time 1.539e+02
+infid 2.084e-03 rel_err 1.008e-03 amp_infid 1.860e-03 step 1000 loss 2.089e-03 time 2.318e+02
+infid 1.120e-03 rel_err 5.369e-04 amp_infid 1.016e-03 step 1500 loss 1.121e-03 time 2.956e+02
+infid 7.408e-04 rel_err 3.475e-04 amp_infid 6.871e-04 step 2000 loss 7.418e-04 time 3.705e+02
+infid 5.530e-04 rel_err 2.545e-04 amp_infid 5.194e-04 step 2500 loss 5.537e-04 time 4.481e+02
+infid 4.379e-04 rel_err 1.975e-04 amp_infid 4.002e-04 step 3000 loss 4.270e-04 time 5.256e+02
+infid 4.664e-04 rel_err 1.730e-04 amp_infid 3.235e-04 step 3500 loss 5.724e-04 time 6.032e+02
+infid 2.595e-04 rel_err 1.168e-04 amp_infid 2.440e-04 step 4000 loss 2.596e-04 time 6.808e+02
+infid 1.567e-03 rel_err 3.530e-04 amp_infid 1.480e-03 sign_wrong_w 1.041e-08 step 4500 loss 8.981e-04 time 7.584e+02
+infid 1.672e-04 rel_err 7.435e-05 amp_infid 1.584e-04 step 5000 loss 1.674e-04 time 8.360e+02
+infid 1.354e-04 rel_err 5.994e-05 amp_infid 1.282e-04 step 5500 loss 1.355e-04 time 9.136e+02
+infid 8.367e-04 rel_err 1.794e-04 amp_infid 1.644e-04 step 6000 loss 3.297e-04 time 9.913e+02
+infid 9.822e-05 rel_err 4.292e-05 amp_infid 9.321e-05 step 6500 loss 9.823e-05 time 1.069e+03
+infid 2.586e-04 rel_err 6.852e-05 amp_infid 9.269e-05 sign_wrong_w 3.485e-09 step 7000 loss 1.204e-04 time 1.147e+03
+infid 1.038e-04 rel_err 3.725e-05 amp_infid 7.781e-05 step 7500 loss 8.455e-05 time 1.224e+03
+infid 3.145e-03 rel_err 5.448e-04 amp_infid 2.968e-03 sign_wrong_w 2.365e-09 step 8000 loss 3.153e-03 time 1.302e+03
+infid 7.262e-05 rel_err 2.681e-05 amp_infid 6.934e-05 step 8500 loss 6.742e-05 time 1.379e+03
+infid 3.006e-04 rel_err 6.146e-05 amp_infid 8.335e-05 step 9000 loss 2.537e-04 time 1.457e+03
+infid 4.971e-05 rel_err 1.959e-05 amp_infid 4.255e-05 step 9500 loss 5.606e-05 time 1.534e+03
+infid 7.052e-05 rel_err 2.138e-05 amp_infid 6.161e-05 step 10000 loss 6.938e-05 time 1.612e+03
+infid 5.017e-04 rel_err 9.243e-05 amp_infid 4.471e-04 step 10500 loss 5.130e-04 time 1.689e+03
+infid 3.925e-05 rel_err 1.432e-05 amp_infid 3.263e-05 step 11000 loss 3.688e-05 time 1.767e+03
+infid 3.366e-04 rel_err 6.364e-05 amp_infid 3.310e-04 sign_wrong_w 1.548e-09 step 11500 loss 2.823e-04 time 1.845e+03
+infid 2.483e-05 rel_err 1.020e-05 amp_infid 2.320e-05 step 12000 loss 2.441e-05 time 1.922e+03
+infid 2.106e-05 rel_err 9.105e-06 amp_infid 2.020e-05 step 12500 loss 2.106e-05 time 2.000e+03
+infid 2.207e-05 rel_err 8.858e-06 amp_infid 1.887e-05 step 13000 loss 2.420e-05 time 2.078e+03
+infid 4.215e-05 rel_err 1.135e-05 amp_infid 2.819e-05 step 13500 loss 3.759e-05 time 2.155e+03
+infid 3.461e-05 rel_err 1.047e-05 amp_infid 1.735e-05 step 14000 loss 2.939e-05 time 2.233e+03
+infid 1.480e-05 rel_err 6.405e-06 amp_infid 1.422e-05 step 14500 loss 1.480e-05 time 2.311e+03
+infid 1.915e-05 rel_err 6.795e-06 amp_infid 1.748e-05 step 15000 loss 2.134e-05 time 2.388e+03
+infid 1.428e-05 rel_err 5.845e-06 amp_infid 1.300e-05 step 15500 loss 1.396e-05 time 2.466e+03
+infid 1.206e-05 rel_err 5.206e-06 amp_infid 1.154e-05 step 16000 loss 1.202e-05 time 2.543e+03
+infid 1.124e-05 rel_err 4.878e-06 amp_infid 1.080e-05 sign_wrong_w 8.539e-10 step 16500 loss 1.124e-05 time 2.621e+03
+infid 1.059e-05 rel_err 4.597e-06 amp_infid 1.018e-05 sign_wrong_w 8.174e-10 step 17000 loss 1.059e-05 time 2.699e+03
+infid 1.004e-05 rel_err 4.359e-06 amp_infid 9.651e-06 sign_wrong_w 7.694e-10 step 17500 loss 1.004e-05 time 2.776e+03
+infid 9.573e-06 rel_err 4.158e-06 amp_infid 9.204e-06 sign_wrong_w 7.412e-10 step 18000 loss 9.574e-06 time 2.854e+03
+infid 9.189e-06 rel_err 3.991e-06 amp_infid 8.836e-06 sign_wrong_w 7.175e-10 step 18500 loss 9.189e-06 time 2.931e+03
+infid 8.878e-06 rel_err 3.857e-06 amp_infid 8.538e-06 sign_wrong_w 6.980e-10 step 19000 loss 8.878e-06 time 3.009e+03
+infid 8.621e-06 rel_err 3.745e-06 amp_infid 8.292e-06 sign_wrong_w 6.818e-10 step 19500 loss 8.621e-06 time 3.087e+03
+infid 8.381e-06 rel_err 3.641e-06 amp_infid 8.062e-06 sign_wrong_w 6.665e-10 step 20000 loss 8.381e-06 time 3.164e+03
+final {'infid': 8.380841741595368e-06, 'rel_err': 3.6412767675149726e-06, 'amp_infid': 8.06248475426763e-06, 'sign_wrong_w': 6.664696441217759e-10, 'step': 20000, 'loss': 8.381378267057029e-06, 'time': 3164.30299448967}

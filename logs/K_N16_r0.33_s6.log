@@ -1,0 +1,27 @@
+    0 E 18.00332+-0.09563 rel_err 1.748e+00 var 9.365e+00 var_I/var 0.00 max_mz 1.00 flip 0.01 dtau 0.0133/0.0400 train_res 0.128 val_res nan mass 0.999/nan distinct 155 ess 1024 lr 3.0e-04 t 342s
+   20 E 5.18616+-0.18087 rel_err 1.216e+00 var 3.350e+01 var_I/var 0.35 max_mz 0.99 flip 0.00 dtau 0.0089/0.0267 train_res 0.149 val_res nan mass 1.001/nan distinct 146 ess 1024 lr 3.0e-04 t 346s
+   40 E -7.76084+-0.17629 rel_err 6.756e-01 var 3.182e+01 var_I/var 0.24 max_mz 0.97 flip 0.01 dtau 0.0104/0.0311 train_res 0.329 val_res nan mass 1.000/nan distinct 295 ess 1024 lr 3.0e-04 t 349s
+   60 E -14.99309+-0.12885 rel_err 3.696e-01 var 1.700e+01 var_I/var 0.24 max_mz 0.90 flip 0.03 dtau 0.0133/0.0400 train_res 0.260 val_res nan mass 0.996/nan distinct 466 ess 1024 lr 3.0e-04 t 353s
+   80 E -19.39741+-0.10624 rel_err 1.854e-01 var 1.156e+01 var_I/var 0.23 max_mz 0.85 flip 0.17 dtau 0.0133/0.0400 train_res 0.302 val_res nan mass 0.997/nan distinct 529 ess 1024 lr 3.0e-04 t 359s
+  100 E -21.36117+-0.07613 rel_err 1.078e-01 var 5.935e+00 var_I/var 0.21 max_mz 0.68 flip 0.35 dtau 0.0133/0.0400 train_res 0.877 val_res nan mass 1.001/nan distinct 498 ess 1024 lr 3.0e-04 t 366s
+  120 E -22.49018+-0.07121 rel_err 6.424e-02 var 5.193e+00 var_I/var 0.19 max_mz 0.56 flip 0.60 dtau 0.0133/0.0400 train_res 0.437 val_res nan mass 1.002/nan distinct 520 ess 1024 lr 3.0e-04 t 372s
+  140 E -23.23252+-0.05772 rel_err 3.329e-02 var 3.411e+00 var_I/var 0.15 max_mz 0.39 flip 0.81 dtau 0.0133/0.0400 train_res 0.372 val_res nan mass 0.998/nan distinct 419 ess 1024 lr 3.0e-04 t 379s
+  160 E -23.64881+-0.03742 rel_err 1.556e-02 var 1.434e+00 var_I/var 0.16 max_mz 0.22 flip 0.93 dtau 0.0133/0.0400 train_res 0.894 val_res nan mass 0.997/nan distinct 337 ess 1024 lr 3.0e-04 t 386s
+  180 E -23.77092+-0.03330 rel_err 8.132e-03 var 1.136e+00 var_I/var 0.10 max_mz 0.11 flip 0.98 dtau 0.0133/0.0400 train_res 0.315 val_res nan mass 0.999/nan distinct 304 ess 1024 lr 3.0e-04 t 393s
+  200 E -23.88519+-0.03028 rel_err 4.381e-03 var 9.387e-01 var_I/var 0.13 max_mz 0.05 flip 0.99 dtau 0.0133/0.0400 train_res 0.275 val_res nan mass 0.999/nan distinct 278 ess 1024 lr 3.0e-04 t 400s
+  220 E -23.91515+-0.02383 rel_err 3.419e-03 var 5.816e-01 var_I/var 0.08 max_mz 0.05 flip 0.99 dtau 0.0133/0.0400 train_res 0.329 val_res nan mass 0.999/nan distinct 273 ess 1024 lr 3.0e-04 t 407s
+  240 E -23.94799+-0.02428 rel_err 2.288e-03 var 6.035e-01 var_I/var 0.06 max_mz 0.04 flip 1.00 dtau 0.0133/0.0400 train_res 0.217 val_res nan mass 1.000/nan distinct 261 ess 1024 lr 3.0e-04 t 415s
+  260 E -23.95064+-0.01783 rel_err 3.045e-03 var 3.256e-01 var_I/var 0.10 max_mz 0.03 flip 1.00 dtau 0.0133/0.0400 train_res 0.386 val_res nan mass 1.000/nan distinct 259 ess 1024 lr 3.0e-04 t 425s
+  280 E -23.83864+-0.03525 rel_err 6.668e-03 var 1.272e+00 var_I/var 0.06 max_mz 0.03 flip 0.99 dtau 0.0133/0.0400 train_res 0.495 val_res nan mass 1.000/nan distinct 277 ess 1024 lr 3.0e-04 t 436s
+  300 E -23.96895+-0.01296 rel_err 2.232e-03 var 1.720e-01 var_I/var 0.08 max_mz 0.02 flip 1.00 dtau 0.0133/0.0400 train_res 0.390 val_res nan mass 1.000/nan distinct 254 ess 1024 lr 3.0e-04 t 446s
+  320 E -23.86979+-0.03791 rel_err 7.343e-03 var 1.471e+00 var_I/var 0.11 max_mz 0.05 flip 0.99 dtau 0.0133/0.0400 train_res 0.646 val_res nan mass 1.000/nan distinct 273 ess 1024 lr 3.0e-04 t 456s
+  340 E -23.96078+-0.01968 rel_err 2.448e-03 var 3.967e-01 var_I/var 0.07 max_mz 0.02 flip 1.00 dtau 0.0133/0.0400 train_res 0.447 val_res nan mass 1.000/nan distinct 258 ess 1024 lr 3.0e-04 t 466s
+  360 E -23.70268+-0.04600 rel_err 8.118e-03 var 2.167e+00 var_I/var 0.09 max_mz 0.06 flip 0.99 dtau 0.0133/0.0400 train_res 4.358 val_res nan mass 0.999/nan distinct 300 ess 1024 lr 3.0e-04 t 477s
+  380 E -23.92897+-0.02304 rel_err 2.480e-03 var 5.436e-01 var_I/var 0.06 max_mz 0.02 flip 1.00 dtau 0.0133/0.0400 train_res 0.367 val_res nan mass 0.999/nan distinct 264 ess 1024 lr 3.0e-04 t 487s
+  400 E -23.95762+-0.02142 rel_err 1.242e-03 var 4.699e-01 var_I/var 0.03 max_mz 0.01 flip 1.00 dtau 0.0133/0.0400 train_res 0.428 val_res nan mass 0.999/nan distinct 257 ess 1024 lr 3.0e-04 t 498s
+  420 E -23.89635+-0.03044 rel_err 6.501e-03 var 9.486e-01 var_I/var 0.11 max_mz 0.03 flip 0.99 dtau 0.0133/0.0400 train_res 0.666 val_res nan mass 1.000/nan distinct 263 ess 1024 lr 3.0e-04 t 508s
+  440 E -23.91736+-0.02426 rel_err 2.788e-03 var 6.026e-01 var_I/var 0.10 max_mz 0.02 flip 1.00 dtau 0.0133/0.0400 train_res 0.611 val_res nan mass 1.000/nan distinct 262 ess 1024 lr 3.0e-04 t 519s
+  460 E -23.99649+-0.01111 rel_err 1.422e-03 var 1.263e-01 var_I/var 0.39 max_mz 0.01 flip 1.00 dtau 0.0133/0.0400 train_res 0.515 val_res nan mass 1.000/nan distinct 255 ess 1024 lr 3.0e-04 t 529s
+  480 E -23.97014+-0.01772 rel_err 1.030e-03 var 3.217e-01 var_I/var 0.13 max_mz 0.02 flip 1.00 dtau 0.0133/0.0400 train_res 0.455 val_res nan mass 1.000/nan distinct 257 ess 1024 lr 3.0e-04 t 542s
+  500 E -23.98350+-0.01026 rel_err 1.257e-03 var 1.077e-01 var_I/var 0.15 max_mz 0.02 flip 1.00 dtau 0.0133/0.0400 train_res 0.376 val_res nan mass 1.000/nan distinct 257 ess 1024 lr 3.0e-04 t 556s
+final {'rel_err': 0.0022518970014662127, 'gs_infid': 0.008975984653231128, 'max_mz': 0.02004066834845, 'flip_amp': 0.9982827245885926} outer steps 511 grad evals 16352 rejected 0 fallback 0 backtracks 0
