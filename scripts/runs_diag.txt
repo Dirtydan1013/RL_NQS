@@ -1,0 +1,2 @@
+diag_N16_frozen experiments/diag_reject.py --theta results/sfinal_F_N16_J0.5_marshall_fidlr_s0.npy --n-sites 16 --marshall --blur-q 0.5
+diag_N20_good experiments/diag_reject.py --theta results/sfinal_F_N20_J0.5_marshall_fidlr_s1.npy --n-sites 20 --marshall --blur-q 0.5

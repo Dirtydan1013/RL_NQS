@@ -1,0 +1,7 @@
+sr_lam1e-3 experiments/exact_train.py --steps 600 --eta-every 20 --method sr --lam-rel 1e-3 --tag sr_lam1e-3 --save-ckpt
+sr_lam1e-4 experiments/exact_train.py --steps 600 --eta-every 20 --method sr --lam-rel 1e-4 --tag sr_lam1e-4 --save-ckpt
+sr_lam1e-8 experiments/exact_train.py --steps 600 --eta-every 20 --method sr --lam-rel 1e-8 --tag sr_lam1e-8 --save-ckpt
+sr_lam1e-10 experiments/exact_train.py --steps 600 --eta-every 20 --method sr --lam-rel 1e-10 --tag sr_lam1e-10 --save-ckpt
+sr_lam1e-12 experiments/exact_train.py --steps 600 --eta-every 20 --method sr --lam-rel 1e-12 --tag sr_lam1e-12 --save-ckpt
+sr_lam1e-6 experiments/exact_train.py --steps 600 --eta-every 20 --method sr --lam-rel 1e-6 --tag sr_lam1e-6 --save-ckpt
+fidreg_K32_ckpt experiments/exact_train.py --steps 600 --eta-every 20 --method fidreg --K 32 --lr 1e-4 --tag fidreg_K32_lr1e-4_ckpt --save-ckpt

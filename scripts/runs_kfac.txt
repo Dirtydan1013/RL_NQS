@@ -1,0 +1,11 @@
+blockdiag_lam1e-2 experiments/exact_train.py --steps 600 --eta-every 20 --method blockdiag --lam-rel 1e-2 --tag blockdiag_lam1e-2
+blockdiag_lam1e-3 experiments/exact_train.py --steps 600 --eta-every 20 --method blockdiag --lam-rel 1e-3 --tag blockdiag_lam1e-3
+blockdiag_lam1e-4 experiments/exact_train.py --steps 600 --eta-every 20 --method blockdiag --lam-rel 1e-4 --tag blockdiag_lam1e-4
+blockdiag_lam1e-6 experiments/exact_train.py --steps 600 --eta-every 20 --method blockdiag --lam-rel 1e-6 --tag blockdiag_lam1e-6
+fidlr_k64_K8_r1 experiments/exact_train.py --steps 600 --eta-every 20 --method fidlr --K 8 --lr 3e-4 --lowrank-k 64 --refresh-every 1 --tag fidlr_k64_K8_r1
+fidlr_k128_K8_r1 experiments/exact_train.py --steps 600 --eta-every 20 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 1 --tag fidlr_k128_K8_r1
+fidlr_k64_K8_r10 experiments/exact_train.py --steps 600 --eta-every 20 --method fidlr --K 8 --lr 3e-4 --lowrank-k 64 --refresh-every 10 --tag fidlr_k64_K8_r10
+fidlr_k128_K8_r10 experiments/exact_train.py --steps 600 --eta-every 20 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag fidlr_k128_K8_r10
+fidlr_k64_K8_r50 experiments/exact_train.py --steps 600 --eta-every 20 --method fidlr --K 8 --lr 3e-4 --lowrank-k 64 --refresh-every 50 --tag fidlr_k64_K8_r50
+fidlr_k128_K8_r50 experiments/exact_train.py --steps 600 --eta-every 20 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 50 --tag fidlr_k128_K8_r50
+fidlr_k64_K32_r10 experiments/exact_train.py --steps 600 --eta-every 20 --method fidlr --K 32 --lr 3e-4 --lowrank-k 64 --refresh-every 10 --tag fidlr_k64_K32_r10

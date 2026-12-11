@@ -1,0 +1,8 @@
+F_N16_j0.7_d32L4_s0 experiments/supervised_fit.py --n-sites 16 --j2 0.7 --d-model 32 --n-layers 4 --seed 0 --steps 20000 --tag F_N16_j0.7_d32L4_s0
+F_N16_j0.7_d32L4_s1 experiments/supervised_fit.py --n-sites 16 --j2 0.7 --d-model 32 --n-layers 4 --seed 1 --steps 20000 --tag F_N16_j0.7_d32L4_s1
+F_N16_j0.7_d64L6_s0 experiments/supervised_fit.py --n-sites 16 --j2 0.7 --d-model 64 --n-layers 6 --seed 0 --steps 20000 --tag F_N16_j0.7_d64L6_s0
+F_N16_j0.7_d64L6_s1 experiments/supervised_fit.py --n-sites 16 --j2 0.7 --d-model 64 --n-layers 6 --seed 1 --steps 20000 --tag F_N16_j0.7_d64L6_s1
+F_N16_j0.5_d32L4_s0 experiments/supervised_fit.py --n-sites 16 --j2 0.5 --d-model 32 --n-layers 4 --seed 0 --steps 20000 --tag F_N16_j0.5_d32L4_s0
+F_N16_j0.5_d32L4_s1 experiments/supervised_fit.py --n-sites 16 --j2 0.5 --d-model 32 --n-layers 4 --seed 1 --steps 20000 --tag F_N16_j0.5_d32L4_s1
+F_N16_j0.5_d64L6_s0 experiments/supervised_fit.py --n-sites 16 --j2 0.5 --d-model 64 --n-layers 6 --seed 0 --steps 20000 --tag F_N16_j0.5_d64L6_s0
+F_N16_j0.5_d64L6_s1 experiments/supervised_fit.py --n-sites 16 --j2 0.5 --d-model 64 --n-layers 6 --seed 1 --steps 20000 --tag F_N16_j0.5_d64L6_s1

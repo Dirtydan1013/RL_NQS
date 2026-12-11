@@ -1,0 +1,16 @@
+E_N16_J0.5_marshall_born_s0 experiments/sampled_train.py --seed 0 --steps 600 --n-sites 16 --j2 0.5 --marshall --method fidreg --K 32 --lr 3e-4 --tag E_N16_J0.5_marshall_born_s0
+E_N16_J0.5_marshall_blur_s0 experiments/sampled_train.py --seed 0 --steps 600 --n-sites 16 --j2 0.5 --marshall --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag E_N16_J0.5_marshall_blur_s0
+E_N16_J0.2_marshall_born_s0 experiments/sampled_train.py --seed 0 --steps 600 --n-sites 16 --j2 0.2 --marshall --method fidreg --K 32 --lr 3e-4 --tag E_N16_J0.2_marshall_born_s0
+E_N16_J0.2_marshall_blur_s0 experiments/sampled_train.py --seed 0 --steps 600 --n-sites 16 --j2 0.2 --marshall --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag E_N16_J0.2_marshall_blur_s0
+E_N20_J0.5_marshall_born_s0 experiments/sampled_train.py --seed 0 --steps 600 --n-sites 20 --j2 0.5 --marshall --method fidreg --K 32 --lr 3e-4 --tag E_N20_J0.5_marshall_born_s0
+E_N20_J0.5_marshall_blur_s0 experiments/sampled_train.py --seed 0 --steps 600 --n-sites 20 --j2 0.5 --marshall --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag E_N20_J0.5_marshall_blur_s0
+E_N20_J0.2_marshall_born_s0 experiments/sampled_train.py --seed 0 --steps 600 --n-sites 20 --j2 0.2 --marshall --method fidreg --K 32 --lr 3e-4 --tag E_N20_J0.2_marshall_born_s0
+E_N20_J0.2_marshall_blur_s0 experiments/sampled_train.py --seed 0 --steps 600 --n-sites 20 --j2 0.2 --marshall --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag E_N20_J0.2_marshall_blur_s0
+E_N16_J0.5_marshall_born_s1 experiments/sampled_train.py --seed 1 --steps 600 --n-sites 16 --j2 0.5 --marshall --method fidreg --K 32 --lr 3e-4 --tag E_N16_J0.5_marshall_born_s1
+E_N16_J0.5_marshall_blur_s1 experiments/sampled_train.py --seed 1 --steps 600 --n-sites 16 --j2 0.5 --marshall --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag E_N16_J0.5_marshall_blur_s1
+E_N16_J0.2_marshall_born_s1 experiments/sampled_train.py --seed 1 --steps 600 --n-sites 16 --j2 0.2 --marshall --method fidreg --K 32 --lr 3e-4 --tag E_N16_J0.2_marshall_born_s1
+E_N16_J0.2_marshall_blur_s1 experiments/sampled_train.py --seed 1 --steps 600 --n-sites 16 --j2 0.2 --marshall --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag E_N16_J0.2_marshall_blur_s1
+E_N20_J0.5_marshall_born_s1 experiments/sampled_train.py --seed 1 --steps 600 --n-sites 20 --j2 0.5 --marshall --method fidreg --K 32 --lr 3e-4 --tag E_N20_J0.5_marshall_born_s1
+E_N20_J0.5_marshall_blur_s1 experiments/sampled_train.py --seed 1 --steps 600 --n-sites 20 --j2 0.5 --marshall --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag E_N20_J0.5_marshall_blur_s1
+E_N20_J0.2_marshall_born_s1 experiments/sampled_train.py --seed 1 --steps 600 --n-sites 20 --j2 0.2 --marshall --method fidreg --K 32 --lr 3e-4 --tag E_N20_J0.2_marshall_born_s1
+E_N20_J0.2_marshall_blur_s1 experiments/sampled_train.py --seed 1 --steps 600 --n-sites 20 --j2 0.2 --marshall --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag E_N20_J0.2_marshall_blur_s1

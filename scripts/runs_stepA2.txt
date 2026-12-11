@@ -1,0 +1,8 @@
+A2_fidreg_K32 experiments/sampled_train.py --steps 600 --fixed-scale --method fidreg --K 32 --lr 3e-4 --tag A2_fidreg_K32
+A2_fidreg_K8 experiments/sampled_train.py --steps 600 --fixed-scale --method fidreg --K 8 --lr 3e-4 --tag A2_fidreg_K8
+A2_fidlr_k128_r10 experiments/sampled_train.py --steps 600 --fixed-scale --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag A2_fidlr_k128_r10
+A2_fidlr_k64_r10 experiments/sampled_train.py --steps 600 --fixed-scale --method fidlr --K 8 --lr 3e-4 --lowrank-k 64 --refresh-every 10 --tag A2_fidlr_k64_r10
+A2_fidreg_K32_M4096 experiments/sampled_train.py --steps 600 --fixed-scale --method fidreg --K 32 --lr 3e-4 --n-samples 4096 --tag A2_fidreg_K32_M4096
+A2_fidlr_k128_r10_M4096 experiments/sampled_train.py --steps 600 --fixed-scale --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --n-samples 4096 --tag A2_fidlr_k128_r10_M4096
+A2_fidreg_K32_eps1e-3 experiments/sampled_train.py --steps 600 --fixed-scale --method fidreg --K 32 --lr 3e-4 --eps-tr 1e-3 --tag A2_fidreg_K32_eps1e-3
+A2_fidlr_k128_r10_eps1e-3 experiments/sampled_train.py --steps 600 --fixed-scale --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --eps-tr 1e-3 --tag A2_fidlr_k128_r10_eps1e-3

@@ -1,0 +1,45 @@
+S0_fidreg_K32_T3 experiments/sampled_train.py --seed 0 --steps 600 --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag S0_fidreg_K32_T3
+S0_fidlr_k128_r10_T3 experiments/sampled_train.py --seed 0 --steps 600 --sample-temp 3 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag S0_fidlr_k128_r10_T3
+S0_cg_K16_T3 experiments/sampled_train.py --seed 0 --steps 600 --sample-temp 3 --method cg --K 16 --tag S0_cg_K16_T3
+S0_march_lr1e-1_T3 experiments/sampled_train.py --seed 0 --steps 600 --sample-temp 3 --method march --jasr-lr 1e-1 --tag S0_march_lr1e-1_T3
+S0_sr_lam1e-3_T3 experiments/sampled_train.py --seed 0 --steps 600 --sample-temp 3 --method sr --lam-rel 1e-3 --tag S0_sr_lam1e-3_T3
+S0_adam_lr1e-3_T3 experiments/sampled_train.py --seed 0 --steps 3000 --sample-temp 3 --method adam --lr 1e-3 --val-every 100 --tag S0_adam_lr1e-3_T3
+S0_fidlr_k128_r10_T2 experiments/sampled_train.py --seed 0 --steps 600 --sample-temp 2 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag S0_fidlr_k128_r10_T2
+S0_fidlr_k128_r10_T1 experiments/sampled_train.py --seed 0 --steps 600 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag S0_fidlr_k128_r10_T1
+S0_fidreg_K32_T1 experiments/sampled_train.py --seed 0 --steps 600 --method fidreg --K 32 --lr 3e-4 --tag S0_fidreg_K32_T1
+S1_fidreg_K32_T3 experiments/sampled_train.py --seed 1 --steps 600 --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag S1_fidreg_K32_T3
+S1_fidlr_k128_r10_T3 experiments/sampled_train.py --seed 1 --steps 600 --sample-temp 3 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag S1_fidlr_k128_r10_T3
+S1_cg_K16_T3 experiments/sampled_train.py --seed 1 --steps 600 --sample-temp 3 --method cg --K 16 --tag S1_cg_K16_T3
+S1_march_lr1e-1_T3 experiments/sampled_train.py --seed 1 --steps 600 --sample-temp 3 --method march --jasr-lr 1e-1 --tag S1_march_lr1e-1_T3
+S1_sr_lam1e-3_T3 experiments/sampled_train.py --seed 1 --steps 600 --sample-temp 3 --method sr --lam-rel 1e-3 --tag S1_sr_lam1e-3_T3
+S1_adam_lr1e-3_T3 experiments/sampled_train.py --seed 1 --steps 3000 --sample-temp 3 --method adam --lr 1e-3 --val-every 100 --tag S1_adam_lr1e-3_T3
+S1_fidlr_k128_r10_T2 experiments/sampled_train.py --seed 1 --steps 600 --sample-temp 2 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag S1_fidlr_k128_r10_T2
+S1_fidlr_k128_r10_T1 experiments/sampled_train.py --seed 1 --steps 600 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag S1_fidlr_k128_r10_T1
+S1_fidreg_K32_T1 experiments/sampled_train.py --seed 1 --steps 600 --method fidreg --K 32 --lr 3e-4 --tag S1_fidreg_K32_T1
+S2_fidreg_K32_T3 experiments/sampled_train.py --seed 2 --steps 600 --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag S2_fidreg_K32_T3
+S2_fidlr_k128_r10_T3 experiments/sampled_train.py --seed 2 --steps 600 --sample-temp 3 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag S2_fidlr_k128_r10_T3
+S2_cg_K16_T3 experiments/sampled_train.py --seed 2 --steps 600 --sample-temp 3 --method cg --K 16 --tag S2_cg_K16_T3
+S2_march_lr1e-1_T3 experiments/sampled_train.py --seed 2 --steps 600 --sample-temp 3 --method march --jasr-lr 1e-1 --tag S2_march_lr1e-1_T3
+S2_sr_lam1e-3_T3 experiments/sampled_train.py --seed 2 --steps 600 --sample-temp 3 --method sr --lam-rel 1e-3 --tag S2_sr_lam1e-3_T3
+S2_adam_lr1e-3_T3 experiments/sampled_train.py --seed 2 --steps 3000 --sample-temp 3 --method adam --lr 1e-3 --val-every 100 --tag S2_adam_lr1e-3_T3
+S2_fidlr_k128_r10_T2 experiments/sampled_train.py --seed 2 --steps 600 --sample-temp 2 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag S2_fidlr_k128_r10_T2
+S2_fidlr_k128_r10_T1 experiments/sampled_train.py --seed 2 --steps 600 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag S2_fidlr_k128_r10_T1
+S2_fidreg_K32_T1 experiments/sampled_train.py --seed 2 --steps 600 --method fidreg --K 32 --lr 3e-4 --tag S2_fidreg_K32_T1
+S3_fidreg_K32_T3 experiments/sampled_train.py --seed 3 --steps 600 --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag S3_fidreg_K32_T3
+S3_fidlr_k128_r10_T3 experiments/sampled_train.py --seed 3 --steps 600 --sample-temp 3 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag S3_fidlr_k128_r10_T3
+S3_cg_K16_T3 experiments/sampled_train.py --seed 3 --steps 600 --sample-temp 3 --method cg --K 16 --tag S3_cg_K16_T3
+S3_march_lr1e-1_T3 experiments/sampled_train.py --seed 3 --steps 600 --sample-temp 3 --method march --jasr-lr 1e-1 --tag S3_march_lr1e-1_T3
+S3_sr_lam1e-3_T3 experiments/sampled_train.py --seed 3 --steps 600 --sample-temp 3 --method sr --lam-rel 1e-3 --tag S3_sr_lam1e-3_T3
+S3_adam_lr1e-3_T3 experiments/sampled_train.py --seed 3 --steps 3000 --sample-temp 3 --method adam --lr 1e-3 --val-every 100 --tag S3_adam_lr1e-3_T3
+S3_fidlr_k128_r10_T2 experiments/sampled_train.py --seed 3 --steps 600 --sample-temp 2 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag S3_fidlr_k128_r10_T2
+S3_fidlr_k128_r10_T1 experiments/sampled_train.py --seed 3 --steps 600 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag S3_fidlr_k128_r10_T1
+S3_fidreg_K32_T1 experiments/sampled_train.py --seed 3 --steps 600 --method fidreg --K 32 --lr 3e-4 --tag S3_fidreg_K32_T1
+S4_fidreg_K32_T3 experiments/sampled_train.py --seed 4 --steps 600 --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag S4_fidreg_K32_T3
+S4_fidlr_k128_r10_T3 experiments/sampled_train.py --seed 4 --steps 600 --sample-temp 3 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag S4_fidlr_k128_r10_T3
+S4_cg_K16_T3 experiments/sampled_train.py --seed 4 --steps 600 --sample-temp 3 --method cg --K 16 --tag S4_cg_K16_T3
+S4_march_lr1e-1_T3 experiments/sampled_train.py --seed 4 --steps 600 --sample-temp 3 --method march --jasr-lr 1e-1 --tag S4_march_lr1e-1_T3
+S4_sr_lam1e-3_T3 experiments/sampled_train.py --seed 4 --steps 600 --sample-temp 3 --method sr --lam-rel 1e-3 --tag S4_sr_lam1e-3_T3
+S4_adam_lr1e-3_T3 experiments/sampled_train.py --seed 4 --steps 3000 --sample-temp 3 --method adam --lr 1e-3 --val-every 100 --tag S4_adam_lr1e-3_T3
+S4_fidlr_k128_r10_T2 experiments/sampled_train.py --seed 4 --steps 600 --sample-temp 2 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag S4_fidlr_k128_r10_T2
+S4_fidlr_k128_r10_T1 experiments/sampled_train.py --seed 4 --steps 600 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag S4_fidlr_k128_r10_T1
+S4_fidreg_K32_T1 experiments/sampled_train.py --seed 4 --steps 600 --method fidreg --K 32 --lr 3e-4 --tag S4_fidreg_K32_T1

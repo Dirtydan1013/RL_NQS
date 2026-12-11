@@ -1,0 +1,20 @@
+A_fidreg_K32 experiments/sampled_train.py --steps 600 --method fidreg --K 32 --lr 3e-4 --tag A_fidreg_K32
+A_fidreg_K8 experiments/sampled_train.py --steps 600 --method fidreg --K 8 --lr 3e-4 --tag A_fidreg_K8
+A_fidlr_k128_r10 experiments/sampled_train.py --steps 600 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag A_fidlr_k128_r10
+A_fidlr_k64_r10 experiments/sampled_train.py --steps 600 --method fidlr --K 8 --lr 3e-4 --lowrank-k 64 --refresh-every 10 --tag A_fidlr_k64_r10
+A_fidlr_k128_r1 experiments/sampled_train.py --steps 600 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 1 --tag A_fidlr_k128_r1
+A_fidlr_k128_r10_exactdirs experiments/sampled_train.py --steps 600 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --lowrank-est exact --tag A_fidlr_k128_r10_exactdirs
+A_cg_K16 experiments/sampled_train.py --steps 600 --method cg --K 16 --tag A_cg_K16
+A_sr_lam1e-3 experiments/sampled_train.py --steps 600 --method sr --lam-rel 1e-3 --tag A_sr_lam1e-3
+A_march_lr1e-1 experiments/sampled_train.py --steps 600 --method march --jasr-lr 1e-1 --tag A_march_lr1e-1
+A_blockdiag_lam1e-3 experiments/sampled_train.py --steps 600 --method blockdiag --lam-rel 1e-3 --tag A_blockdiag_lam1e-3
+A_fidreg_K32_M256 experiments/sampled_train.py --steps 600 --method fidreg --K 32 --lr 3e-4 --n-samples 256 --tag A_fidreg_K32_M256
+A_fidlr_k128_r10_M256 experiments/sampled_train.py --steps 600 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --n-samples 256 --tag A_fidlr_k128_r10_M256
+A_cg_K16_M256 experiments/sampled_train.py --steps 600 --method cg --K 16 --n-samples 256 --tag A_cg_K16_M256
+A_sr_lam1e-3_M256 experiments/sampled_train.py --steps 600 --method sr --lam-rel 1e-3 --n-samples 256 --tag A_sr_lam1e-3_M256
+A_fidreg_K32_M4096 experiments/sampled_train.py --steps 600 --method fidreg --K 32 --lr 3e-4 --n-samples 4096 --tag A_fidreg_K32_M4096
+A_fidlr_k128_r10_M4096 experiments/sampled_train.py --steps 600 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --n-samples 4096 --tag A_fidlr_k128_r10_M4096
+A_cg_K16_M4096 experiments/sampled_train.py --steps 600 --method cg --K 16 --n-samples 4096 --tag A_cg_K16_M4096
+A_sr_lam1e-3_M4096 experiments/sampled_train.py --steps 600 --method sr --lam-rel 1e-3 --n-samples 4096 --tag A_sr_lam1e-3_M4096
+A_adam_lr1e-3 experiments/sampled_train.py --steps 3000 --method adam --lr 1e-3 --val-every 100 --tag A_adam_lr1e-3
+A_pwo_ref experiments/sampled_train.py --steps 10000 --method pwo --K 4 --lr 1e-4 --onecycle-steps 40000 --val-every 200 --eval-every 50 --tag A_pwo_ref

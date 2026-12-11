@@ -1,0 +1,36 @@
+J_N16_j0.0_r1_s0 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.0 --n-sites 16 --seed 0  --tag J_N16_j0.0_r1_s0
+J_N16_j0.0_r0.1a100_s0 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.0 --n-sites 16 --seed 0 --amp-ratio 0.1 --amp-ratio-anneal 100 --tag J_N16_j0.0_r0.1a100_s0
+J_N16_j0.0_budget_s0 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.0 --n-sites 16 --seed 0 --amp-ratio-auto budget --tag J_N16_j0.0_budget_s0
+J_N16_j0.3_r1_s0 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.3 --n-sites 16 --seed 0  --tag J_N16_j0.3_r1_s0
+J_N16_j0.3_r0.1a100_s0 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.3 --n-sites 16 --seed 0 --amp-ratio 0.1 --amp-ratio-anneal 100 --tag J_N16_j0.3_r0.1a100_s0
+J_N16_j0.3_budget_s0 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.3 --n-sites 16 --seed 0 --amp-ratio-auto budget --tag J_N16_j0.3_budget_s0
+J_N16_j0.7_r1_s0 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.7 --n-sites 16 --seed 0  --tag J_N16_j0.7_r1_s0
+J_N16_j0.7_r0.1a100_s0 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.7 --n-sites 16 --seed 0 --amp-ratio 0.1 --amp-ratio-anneal 100 --tag J_N16_j0.7_r0.1a100_s0
+J_N16_j0.7_budget_s0 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.7 --n-sites 16 --seed 0 --amp-ratio-auto budget --tag J_N16_j0.7_budget_s0
+J_N16_j0.0_r1_s1 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.0 --n-sites 16 --seed 1  --tag J_N16_j0.0_r1_s1
+J_N16_j0.0_r0.1a100_s1 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.0 --n-sites 16 --seed 1 --amp-ratio 0.1 --amp-ratio-anneal 100 --tag J_N16_j0.0_r0.1a100_s1
+J_N16_j0.0_budget_s1 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.0 --n-sites 16 --seed 1 --amp-ratio-auto budget --tag J_N16_j0.0_budget_s1
+J_N16_j0.3_r1_s1 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.3 --n-sites 16 --seed 1  --tag J_N16_j0.3_r1_s1
+J_N16_j0.3_r0.1a100_s1 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.3 --n-sites 16 --seed 1 --amp-ratio 0.1 --amp-ratio-anneal 100 --tag J_N16_j0.3_r0.1a100_s1
+J_N16_j0.3_budget_s1 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.3 --n-sites 16 --seed 1 --amp-ratio-auto budget --tag J_N16_j0.3_budget_s1
+J_N16_j0.7_r1_s1 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.7 --n-sites 16 --seed 1  --tag J_N16_j0.7_r1_s1
+J_N16_j0.7_r0.1a100_s1 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.7 --n-sites 16 --seed 1 --amp-ratio 0.1 --amp-ratio-anneal 100 --tag J_N16_j0.7_r0.1a100_s1
+J_N16_j0.7_budget_s1 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.7 --n-sites 16 --seed 1 --amp-ratio-auto budget --tag J_N16_j0.7_budget_s1
+J_N16_j0.0_r1_s2 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.0 --n-sites 16 --seed 2  --tag J_N16_j0.0_r1_s2
+J_N16_j0.0_r0.1a100_s2 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.0 --n-sites 16 --seed 2 --amp-ratio 0.1 --amp-ratio-anneal 100 --tag J_N16_j0.0_r0.1a100_s2
+J_N16_j0.0_budget_s2 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.0 --n-sites 16 --seed 2 --amp-ratio-auto budget --tag J_N16_j0.0_budget_s2
+J_N16_j0.3_r1_s2 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.3 --n-sites 16 --seed 2  --tag J_N16_j0.3_r1_s2
+J_N16_j0.3_r0.1a100_s2 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.3 --n-sites 16 --seed 2 --amp-ratio 0.1 --amp-ratio-anneal 100 --tag J_N16_j0.3_r0.1a100_s2
+J_N16_j0.3_budget_s2 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.3 --n-sites 16 --seed 2 --amp-ratio-auto budget --tag J_N16_j0.3_budget_s2
+J_N16_j0.7_r1_s2 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.7 --n-sites 16 --seed 2  --tag J_N16_j0.7_r1_s2
+J_N16_j0.7_r0.1a100_s2 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.7 --n-sites 16 --seed 2 --amp-ratio 0.1 --amp-ratio-anneal 100 --tag J_N16_j0.7_r0.1a100_s2
+J_N16_j0.7_budget_s2 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.7 --n-sites 16 --seed 2 --amp-ratio-auto budget --tag J_N16_j0.7_budget_s2
+J_N16_j0.0_r1_s3 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.0 --n-sites 16 --seed 3  --tag J_N16_j0.0_r1_s3
+J_N16_j0.0_r0.1a100_s3 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.0 --n-sites 16 --seed 3 --amp-ratio 0.1 --amp-ratio-anneal 100 --tag J_N16_j0.0_r0.1a100_s3
+J_N16_j0.0_budget_s3 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.0 --n-sites 16 --seed 3 --amp-ratio-auto budget --tag J_N16_j0.0_budget_s3
+J_N16_j0.3_r1_s3 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.3 --n-sites 16 --seed 3  --tag J_N16_j0.3_r1_s3
+J_N16_j0.3_r0.1a100_s3 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.3 --n-sites 16 --seed 3 --amp-ratio 0.1 --amp-ratio-anneal 100 --tag J_N16_j0.3_r0.1a100_s3
+J_N16_j0.3_budget_s3 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.3 --n-sites 16 --seed 3 --amp-ratio-auto budget --tag J_N16_j0.3_budget_s3
+J_N16_j0.7_r1_s3 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.7 --n-sites 16 --seed 3  --tag J_N16_j0.7_r1_s3
+J_N16_j0.7_r0.1a100_s3 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.7 --n-sites 16 --seed 3 --amp-ratio 0.1 --amp-ratio-anneal 100 --tag J_N16_j0.7_r0.1a100_s3
+J_N16_j0.7_budget_s3 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --steps 600 --stop-at 1e-3 --val-every 0 --j2 0.7 --n-sites 16 --seed 3 --amp-ratio-auto budget --tag J_N16_j0.7_budget_s3

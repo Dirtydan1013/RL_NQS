@@ -1,0 +1,48 @@
+K_N20_r1_s0 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 0 --tag K_N20_r1_s0
+K_N20_r0.33_s0 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 0 --tag K_N20_r0.33_s0 --amp-ratio 0.333
+K_N20_r0.1_s0 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 0 --tag K_N20_r0.1_s0 --amp-ratio 0.1
+K_N20_r3_s0 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 0 --tag K_N20_r3_s0 --amp-ratio 3
+K_N20_r0.1a100_s0 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 0 --tag K_N20_r0.1a100_s0 --amp-ratio 0.1 --amp-ratio-anneal 100
+K_N20_uinit_s0 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 0 --tag K_N20_uinit_s0 --amp-init-scale 0
+K_N20_r1_s1 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 1 --tag K_N20_r1_s1
+K_N20_r0.33_s1 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 1 --tag K_N20_r0.33_s1 --amp-ratio 0.333
+K_N20_r0.1_s1 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 1 --tag K_N20_r0.1_s1 --amp-ratio 0.1
+K_N20_r3_s1 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 1 --tag K_N20_r3_s1 --amp-ratio 3
+K_N20_r0.1a100_s1 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 1 --tag K_N20_r0.1a100_s1 --amp-ratio 0.1 --amp-ratio-anneal 100
+K_N20_uinit_s1 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 1 --tag K_N20_uinit_s1 --amp-init-scale 0
+K_N20_r1_s2 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 2 --tag K_N20_r1_s2
+K_N20_r0.33_s2 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 2 --tag K_N20_r0.33_s2 --amp-ratio 0.333
+K_N20_r0.1_s2 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 2 --tag K_N20_r0.1_s2 --amp-ratio 0.1
+K_N20_r3_s2 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 2 --tag K_N20_r3_s2 --amp-ratio 3
+K_N20_r0.1a100_s2 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 2 --tag K_N20_r0.1a100_s2 --amp-ratio 0.1 --amp-ratio-anneal 100
+K_N20_uinit_s2 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 2 --tag K_N20_uinit_s2 --amp-init-scale 0
+K_N20_r1_s3 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 3 --tag K_N20_r1_s3
+K_N20_r0.33_s3 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 3 --tag K_N20_r0.33_s3 --amp-ratio 0.333
+K_N20_r0.1_s3 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 3 --tag K_N20_r0.1_s3 --amp-ratio 0.1
+K_N20_r3_s3 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 3 --tag K_N20_r3_s3 --amp-ratio 3
+K_N20_r0.1a100_s3 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 3 --tag K_N20_r0.1a100_s3 --amp-ratio 0.1 --amp-ratio-anneal 100
+K_N20_uinit_s3 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 3 --tag K_N20_uinit_s3 --amp-init-scale 0
+K_N20_r1_s4 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 4 --tag K_N20_r1_s4
+K_N20_r0.33_s4 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 4 --tag K_N20_r0.33_s4 --amp-ratio 0.333
+K_N20_r0.1_s4 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 4 --tag K_N20_r0.1_s4 --amp-ratio 0.1
+K_N20_r3_s4 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 4 --tag K_N20_r3_s4 --amp-ratio 3
+K_N20_r0.1a100_s4 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 4 --tag K_N20_r0.1a100_s4 --amp-ratio 0.1 --amp-ratio-anneal 100
+K_N20_uinit_s4 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 4 --tag K_N20_uinit_s4 --amp-init-scale 0
+K_N20_r1_s5 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 5 --tag K_N20_r1_s5
+K_N20_r0.33_s5 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 5 --tag K_N20_r0.33_s5 --amp-ratio 0.333
+K_N20_r0.1_s5 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 5 --tag K_N20_r0.1_s5 --amp-ratio 0.1
+K_N20_r3_s5 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 5 --tag K_N20_r3_s5 --amp-ratio 3
+K_N20_r0.1a100_s5 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 5 --tag K_N20_r0.1a100_s5 --amp-ratio 0.1 --amp-ratio-anneal 100
+K_N20_uinit_s5 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 5 --tag K_N20_uinit_s5 --amp-init-scale 0
+K_N20_r1_s6 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 6 --tag K_N20_r1_s6
+K_N20_r0.33_s6 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 6 --tag K_N20_r0.33_s6 --amp-ratio 0.333
+K_N20_r0.1_s6 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 6 --tag K_N20_r0.1_s6 --amp-ratio 0.1
+K_N20_r3_s6 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 6 --tag K_N20_r3_s6 --amp-ratio 3
+K_N20_r0.1a100_s6 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 6 --tag K_N20_r0.1a100_s6 --amp-ratio 0.1 --amp-ratio-anneal 100
+K_N20_uinit_s6 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 6 --tag K_N20_uinit_s6 --amp-init-scale 0
+K_N20_r1_s7 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 7 --tag K_N20_r1_s7
+K_N20_r0.33_s7 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 7 --tag K_N20_r0.33_s7 --amp-ratio 0.333
+K_N20_r0.1_s7 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 7 --tag K_N20_r0.1_s7 --amp-ratio 0.1
+K_N20_r3_s7 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 7 --tag K_N20_r3_s7 --amp-ratio 3
+K_N20_r0.1a100_s7 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 7 --tag K_N20_r0.1a100_s7 --amp-ratio 0.1 --amp-ratio-anneal 100
+K_N20_uinit_s7 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 20 --seed 7 --tag K_N20_uinit_s7 --amp-init-scale 0

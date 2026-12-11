@@ -1,0 +1,6 @@
+march_var_lr3e-1 experiments/exact_train.py --steps 600 --eta-every 20 --method march --jasr-lr 3e-1 --tag march_var_lr3e-1
+march_var_lr1e0 experiments/exact_train.py --steps 600 --eta-every 20 --method march --jasr-lr 1e0 --tag march_var_lr1e0
+spring_lr1e-1 experiments/exact_train.py --steps 600 --eta-every 20 --method march --march-beta -1 --jasr-lr 1e-1 --tag spring_lr1e-1
+robustsr_lr1e-1 experiments/exact_train.py --steps 600 --eta-every 20 --method march --march-beta -1 --spring-mu -1 --jasr-lr 1e-1 --tag robustsr_lr1e-1
+spring_lr3e-1 experiments/exact_train.py --steps 600 --eta-every 20 --method march --march-beta -1 --jasr-lr 3e-1 --tag spring_lr3e-1
+robustsr_lr3e-1 experiments/exact_train.py --steps 600 --eta-every 20 --method march --march-beta -1 --spring-mu -1 --jasr-lr 3e-1 --tag robustsr_lr3e-1

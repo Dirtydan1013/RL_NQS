@@ -1,0 +1,16 @@
+C0_fidreg_K32_blur0.5 experiments/sampled_train.py --seed 0 --steps 600 --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag C0_fidreg_K32_blur0.5
+C0_fidlr_k128_r10_blur0.5 experiments/sampled_train.py --seed 0 --steps 600 --stop-at 0 --blur-q 0.5 --reject-above 10 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag C0_fidlr_k128_r10_blur0.5
+C1_fidreg_K32_blur0.5 experiments/sampled_train.py --seed 1 --steps 600 --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag C1_fidreg_K32_blur0.5
+C1_fidlr_k128_r10_blur0.5 experiments/sampled_train.py --seed 1 --steps 600 --stop-at 0 --blur-q 0.5 --reject-above 10 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag C1_fidlr_k128_r10_blur0.5
+C2_fidreg_K32_blur0.5 experiments/sampled_train.py --seed 2 --steps 600 --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag C2_fidreg_K32_blur0.5
+C2_fidlr_k128_r10_blur0.5 experiments/sampled_train.py --seed 2 --steps 600 --stop-at 0 --blur-q 0.5 --reject-above 10 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag C2_fidlr_k128_r10_blur0.5
+C3_fidreg_K32_blur0.5 experiments/sampled_train.py --seed 3 --steps 600 --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag C3_fidreg_K32_blur0.5
+C3_fidlr_k128_r10_blur0.5 experiments/sampled_train.py --seed 3 --steps 600 --stop-at 0 --blur-q 0.5 --reject-above 10 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag C3_fidlr_k128_r10_blur0.5
+C4_fidreg_K32_blur0.5 experiments/sampled_train.py --seed 4 --steps 600 --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag C4_fidreg_K32_blur0.5
+C4_fidlr_k128_r10_blur0.5 experiments/sampled_train.py --seed 4 --steps 600 --stop-at 0 --blur-q 0.5 --reject-above 10 --method fidlr --K 8 --lr 1e-3 --lowrank-k 128 --refresh-every 10 --tag C4_fidlr_k128_r10_blur0.5
+C_fidreg_K32_blur0.2_s0 experiments/sampled_train.py --seed 0 --steps 600 --blur-q 0.2 --method fidreg --K 32 --lr 3e-4 --tag C_fidreg_K32_blur0.2_s0
+C_N16_J0.5_blur0.5_s0 experiments/sampled_train.py --seed 0 --steps 600 --n-sites 16 --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag C_N16_J0.5_blur0.5_s0
+C_N20_J0.5_blur0.5_s0 experiments/sampled_train.py --seed 0 --steps 600 --n-sites 20 --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag C_N20_J0.5_blur0.5_s0
+C_fidreg_K32_blur0.2_s1 experiments/sampled_train.py --seed 1 --steps 600 --blur-q 0.2 --method fidreg --K 32 --lr 3e-4 --tag C_fidreg_K32_blur0.2_s1
+C_N16_J0.5_blur0.5_s1 experiments/sampled_train.py --seed 1 --steps 600 --n-sites 16 --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag C_N16_J0.5_blur0.5_s1
+C_N20_J0.5_blur0.5_s1 experiments/sampled_train.py --seed 1 --steps 600 --n-sites 20 --blur-q 0.5 --method fidreg --K 32 --lr 3e-4 --tag C_N20_J0.5_blur0.5_s1

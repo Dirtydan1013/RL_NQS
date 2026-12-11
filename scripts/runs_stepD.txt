@@ -1,0 +1,12 @@
+D_J0.0_plain_s0 experiments/sampled_train.py --seed 0 --steps 600 --j2 0.0 --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag D_J0.0_plain_s0
+D_J0.0_marshall_s0 experiments/sampled_train.py --seed 0 --steps 600 --j2 0.0 --marshall --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag D_J0.0_marshall_s0
+D_J0.2_plain_s0 experiments/sampled_train.py --seed 0 --steps 600 --j2 0.2 --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag D_J0.2_plain_s0
+D_J0.2_marshall_s0 experiments/sampled_train.py --seed 0 --steps 600 --j2 0.2 --marshall --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag D_J0.2_marshall_s0
+D_J0.0_plain_s1 experiments/sampled_train.py --seed 1 --steps 600 --j2 0.0 --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag D_J0.0_plain_s1
+D_J0.0_marshall_s1 experiments/sampled_train.py --seed 1 --steps 600 --j2 0.0 --marshall --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag D_J0.0_marshall_s1
+D_J0.2_plain_s1 experiments/sampled_train.py --seed 1 --steps 600 --j2 0.2 --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag D_J0.2_plain_s1
+D_J0.2_marshall_s1 experiments/sampled_train.py --seed 1 --steps 600 --j2 0.2 --marshall --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag D_J0.2_marshall_s1
+D_J0.0_plain_s2 experiments/sampled_train.py --seed 2 --steps 600 --j2 0.0 --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag D_J0.0_plain_s2
+D_J0.0_marshall_s2 experiments/sampled_train.py --seed 2 --steps 600 --j2 0.0 --marshall --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag D_J0.0_marshall_s2
+D_J0.2_plain_s2 experiments/sampled_train.py --seed 2 --steps 600 --j2 0.2 --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag D_J0.2_plain_s2
+D_J0.2_marshall_s2 experiments/sampled_train.py --seed 2 --steps 600 --j2 0.2 --marshall --sample-temp 3 --method fidreg --K 32 --lr 3e-4 --tag D_J0.2_marshall_s2

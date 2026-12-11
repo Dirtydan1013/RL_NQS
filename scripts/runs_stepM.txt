@@ -1,0 +1,8 @@
+M_N16_bothslow_s0 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --eps-tr 1e-4 --dtau-max 0.004 --seed 0 --tag M_N16_bothslow_s0
+M_N16_bothslow_s1 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --eps-tr 1e-4 --dtau-max 0.004 --seed 1 --tag M_N16_bothslow_s1
+M_N16_bothslow_s2 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --eps-tr 1e-4 --dtau-max 0.004 --seed 2 --tag M_N16_bothslow_s2
+M_N16_bothslow_s3 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --eps-tr 1e-4 --dtau-max 0.004 --seed 3 --tag M_N16_bothslow_s3
+M_N16_bothslow_s4 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --eps-tr 1e-4 --dtau-max 0.004 --seed 4 --tag M_N16_bothslow_s4
+M_N16_bothslow_s5 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --eps-tr 1e-4 --dtau-max 0.004 --seed 5 --tag M_N16_bothslow_s5
+M_N16_bothslow_s6 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --eps-tr 1e-4 --dtau-max 0.004 --seed 6 --tag M_N16_bothslow_s6
+M_N16_bothslow_s7 experiments/sampled_train.py --method fidreg --K 32 --lr 3e-4 --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --eps-tr 1e-4 --dtau-max 0.004 --seed 7 --tag M_N16_bothslow_s7

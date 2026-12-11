@@ -1,0 +1,17 @@
+fidreg_K8_lr3e-5 experiments/exact_train.py --steps 600 --eta-every 50 --method fidreg --K 8 --lr 3e-5 --tag fidreg_K8_lr3e-5
+fidreg_K8_lr1e-4 experiments/exact_train.py --steps 600 --eta-every 50 --method fidreg --K 8 --lr 1e-4 --tag fidreg_K8_lr1e-4
+fidreg_K8_lr3e-4 experiments/exact_train.py --steps 600 --eta-every 50 --method fidreg --K 8 --lr 3e-4 --tag fidreg_K8_lr3e-4
+fidreg_K32_lr3e-5 experiments/exact_train.py --steps 600 --eta-every 50 --method fidreg --K 32 --lr 3e-5 --tag fidreg_K32_lr3e-5
+fidreg_K32_lr1e-4 experiments/exact_train.py --steps 600 --eta-every 50 --method fidreg --K 32 --lr 1e-4 --tag fidreg_K32_lr1e-4
+fidreg_K32_lr3e-4 experiments/exact_train.py --steps 600 --eta-every 50 --method fidreg --K 32 --lr 3e-4 --tag fidreg_K32_lr3e-4
+fidreg_K32_lr1e-4_fresh experiments/exact_train.py --steps 600 --eta-every 50 --method fidreg --K 32 --lr 1e-4 --fresh-adam --tag fidreg_K32_lr1e-4_fresh
+pwo_K4_eps1e-3_lr1e-4 experiments/exact_train.py --steps 600 --eta-every 50 --method pwo --K 4 --lr 1e-4 --pwo-eps 1e-3 --pwo-norm separate --tag pwo_K4_eps1e-3_lr1e-4
+pwo_K4_eps1e-3_lr3e-4 experiments/exact_train.py --steps 600 --eta-every 50 --method pwo --K 4 --lr 3e-4 --pwo-eps 1e-3 --pwo-norm separate --tag pwo_K4_eps1e-3_lr3e-4
+pwo_K8_eps1e-2_lr1e-4 experiments/exact_train.py --steps 600 --eta-every 50 --method pwo --K 8 --lr 1e-4 --pwo-eps 1e-2 --pwo-norm joint --tag pwo_K8_eps1e-2_lr1e-4
+pwo_K32_eps1e-2_lr1e-4 experiments/exact_train.py --steps 600 --eta-every 50 --method pwo --K 32 --lr 1e-4 --pwo-eps 1e-2 --pwo-norm joint --tag pwo_K32_eps1e-2_lr1e-4
+adam_lr1e-4 experiments/exact_train.py --steps 3000 --method adam --lr 1e-4 --tag adam_lr1e-4
+adam_lr3e-4 experiments/exact_train.py --steps 3000 --method adam --lr 3e-4 --tag adam_lr3e-4
+adam_lr1e-3 experiments/exact_train.py --steps 3000 --method adam --lr 1e-3 --tag adam_lr1e-3
+cg_K4 experiments/exact_train.py --steps 600 --eta-every 50 --method cg --K 4 --tag cg_K4
+cg_K16 experiments/exact_train.py --steps 600 --eta-every 50 --method cg --K 16 --tag cg_K16
+cg_K64 experiments/exact_train.py --steps 600 --eta-every 50 --method cg --K 64 --tag cg_K64

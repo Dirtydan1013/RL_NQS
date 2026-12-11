@@ -1,0 +1,12 @@
+linreg_K32_lr3e-4 experiments/exact_train.py --steps 600 --eta-every 20 --method linreg --K 32 --lr 3e-4 --tag linreg_K32_lr3e-4
+linreg_K32_lr1e-4 experiments/exact_train.py --steps 600 --eta-every 20 --method linreg --K 32 --lr 1e-4 --tag linreg_K32_lr1e-4
+linreg_K8_lr3e-4 experiments/exact_train.py --steps 600 --eta-every 20 --method linreg --K 8 --lr 3e-4 --tag linreg_K8_lr3e-4
+march_diff_lam1e-3 experiments/exact_train.py --steps 600 --eta-every 20 --method march --march-mode diff --lam-rel 1e-3 --tag march_diff_lam1e-3
+march_diff_lam1e-6 experiments/exact_train.py --steps 600 --eta-every 20 --method march --march-mode diff --lam-rel 1e-6 --tag march_diff_lam1e-6
+march_var_lam1e-3 experiments/exact_train.py --steps 600 --eta-every 20 --method march --march-mode var --lam-rel 1e-3 --tag march_var_lam1e-3
+march_var_lam1e-6 experiments/exact_train.py --steps 600 --eta-every 20 --method march --march-mode var --lam-rel 1e-6 --tag march_var_lam1e-6
+march_none_lam1e-3 experiments/exact_train.py --steps 600 --eta-every 20 --method march --march-mode none --lam-rel 1e-3 --tag march_none_lam1e-3
+march_none_lam1e-6 experiments/exact_train.py --steps 600 --eta-every 20 --method march --march-mode none --lam-rel 1e-6 --tag march_none_lam1e-6
+fidreg_K32_eps1e-1 experiments/exact_train.py --steps 600 --eta-every 20 --method fidreg --K 32 --lr 3e-4 --eps-tr 1e-1 --dtau-max 0.06 --tag fidreg_K32_lr3e-4_eps1e-1
+linreg_K32_eps1e-1 experiments/exact_train.py --steps 600 --eta-every 20 --method linreg --K 32 --lr 3e-4 --eps-tr 1e-1 --dtau-max 0.06 --tag linreg_K32_lr3e-4_eps1e-1
+cg_K16_eps1e-1 experiments/exact_train.py --steps 600 --eta-every 20 --method cg --K 16 --eps-tr 1e-1 --dtau-max 0.06 --tag cg_K16_eps1e-1

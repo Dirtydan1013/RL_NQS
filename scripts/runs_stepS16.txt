@@ -1,0 +1,16 @@
+S_N16_sr_s0 experiments/sampled_train.py --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --lam-rel 1e-3 --method sr --seed 0 --tag S_N16_sr_s0
+S_N16_srhalf_s0 experiments/sampled_train.py --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --lam-rel 1e-3 --method srhalf --seed 0 --tag S_N16_srhalf_s0
+S_N16_sr_s1 experiments/sampled_train.py --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --lam-rel 1e-3 --method sr --seed 1 --tag S_N16_sr_s1
+S_N16_srhalf_s1 experiments/sampled_train.py --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --lam-rel 1e-3 --method srhalf --seed 1 --tag S_N16_srhalf_s1
+S_N16_sr_s2 experiments/sampled_train.py --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --lam-rel 1e-3 --method sr --seed 2 --tag S_N16_sr_s2
+S_N16_srhalf_s2 experiments/sampled_train.py --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --lam-rel 1e-3 --method srhalf --seed 2 --tag S_N16_srhalf_s2
+S_N16_sr_s3 experiments/sampled_train.py --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --lam-rel 1e-3 --method sr --seed 3 --tag S_N16_sr_s3
+S_N16_srhalf_s3 experiments/sampled_train.py --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --lam-rel 1e-3 --method srhalf --seed 3 --tag S_N16_srhalf_s3
+S_N16_sr_s4 experiments/sampled_train.py --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --lam-rel 1e-3 --method sr --seed 4 --tag S_N16_sr_s4
+S_N16_srhalf_s4 experiments/sampled_train.py --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --lam-rel 1e-3 --method srhalf --seed 4 --tag S_N16_srhalf_s4
+S_N16_sr_s5 experiments/sampled_train.py --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --lam-rel 1e-3 --method sr --seed 5 --tag S_N16_sr_s5
+S_N16_srhalf_s5 experiments/sampled_train.py --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --lam-rel 1e-3 --method srhalf --seed 5 --tag S_N16_srhalf_s5
+S_N16_sr_s6 experiments/sampled_train.py --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --lam-rel 1e-3 --method sr --seed 6 --tag S_N16_sr_s6
+S_N16_srhalf_s6 experiments/sampled_train.py --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --lam-rel 1e-3 --method srhalf --seed 6 --tag S_N16_srhalf_s6
+S_N16_sr_s7 experiments/sampled_train.py --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --lam-rel 1e-3 --method sr --seed 7 --tag S_N16_sr_s7
+S_N16_srhalf_s7 experiments/sampled_train.py --j2 0.5 --steps 600 --stop-at 1e-3 --val-every 0 --n-sites 16 --lam-rel 1e-3 --method srhalf --seed 7 --tag S_N16_srhalf_s7
