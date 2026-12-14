@@ -52,9 +52,13 @@ def settings(args, defaults):
 
 
 def run_lists():
-    """{tag: name of the first scripts/runs_<name>.txt that lists it}"""
+    """{tag: name of the scripts/runs_<name>.txt that lists it}
+
+    A tag listed in several files (a later list repeating earlier runs, e.g. stepJ2 after stepJ) goes to the
+    first one in name order, which is the earlier list.  File dates are not used: a clone does not keep them.
+    """
     out = {}
-    for f in sorted(glob.glob(os.path.join(ROOT, "scripts", "runs_*.txt")), key=os.path.getmtime):
+    for f in sorted(glob.glob(os.path.join(ROOT, "scripts", "runs_*.txt"))):
         for line in open(f):
             tok = line.split()
             if tok and not tok[0].startswith("#"):
